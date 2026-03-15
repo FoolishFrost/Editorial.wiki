@@ -3,20 +3,20 @@
 Editorial is a fiction-focused desktop editor for drafting, revising, and quickly spotting style issues.
 
 ## Quick Links
-- Latest release page: https://github.com/FoolishFrost/Editorial/releases/tag/v1.0.0
-- Installer download: https://github.com/FoolishFrost/Editorial/releases/download/v1.0.0/Editorial-Setup-1.0.0.exe
-- Portable download: https://github.com/FoolishFrost/Editorial/releases/download/v1.0.0/Editorial-1.0.0-portable.zip
+- Latest release page: https://github.com/FoolishFrost/Editorial/releases/tag/v1.1.0
+- Installer download: https://github.com/FoolishFrost/Editorial/releases/download/v1.1.0/Editorial-Setup-1.1.0.exe
+- Portable download: https://github.com/FoolishFrost/Editorial/releases/download/v1.1.0/Editorial-1.1.0-portable.zip
 - Source repository: https://github.com/FoolishFrost/Editorial
 
 ## Install and Launch
 
 ### Installer
-1. Run Editorial-Setup-1.0.0.exe.
+1. Run Editorial-Setup-1.1.0.exe.
 2. Complete setup.
 3. Launch Editorial from Start Menu or desktop shortcut.
 
 ### Portable
-1. Extract Editorial-1.0.0-portable.zip.
+1. Extract Editorial-1.1.0-portable.zip.
 2. Run Editorial.exe.
 
 ## Main Workflow
@@ -66,6 +66,8 @@ Left-side gutters:
 - Word Count
 
 ### Help
+- Docs
+- Check for Updates
 - About Editorial
 
 ## Keyboard Shortcuts
@@ -115,4 +117,4 @@ Examples:
 - Reinstall using latest setup executable.
 
 ## Version
-Current release documented here: **1.0.0**.
+Current release documented here: **1.1.0**.
