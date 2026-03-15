@@ -116,5 +116,24 @@ Examples:
 - Use the portable build as fallback.
 - Reinstall using latest setup executable.
 
+### Windows SmartScreen warning
+- SmartScreen may show "Windows protected your PC" for unsigned apps.
+- Click **More info**.
+- Verify the app name is **Editorial** and publisher is expected for this release.
+- Click **Run anyway** to continue.
+- If your organization blocks unknown apps, ask your administrator to allow the installer.
+
+### Chrome and Edge blocked downloads
+- Browsers may flag newly published EXE/ZIP files as uncommon.
+- In **Chrome**:
+	- Open Downloads (Ctrl+J).
+	- Find the Editorial file and choose **Keep**.
+	- If prompted again, choose **Keep anyway**.
+- In **Microsoft Edge**:
+	- Open Downloads (Ctrl+J).
+	- For the Editorial file, click **...** then **Keep**.
+	- Confirm with **Show more** -> **Keep anyway** if needed.
+- After download, scan the file with your antivirus if you want an extra verification step.
+
 ## Version
 Current release documented here: **1.1.0**.
