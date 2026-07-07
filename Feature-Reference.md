@@ -23,7 +23,7 @@ Highlights weaker modifying language for revision passes.
 Shortcut: Ctrl+Shift+W
 
 ### Punctuation
-Flags dialogue punctuation patterns such as quote, dash, ellipsis, and loud punctuation issues.
+Flags dialogue punctuation patterns such as quote, dash, ellipsis, and loud punctuation issues. Also includes options under the Edit -> Punctuation menu to normalize ellipses to standard unspaced formatting (`...`), clean extra whitespaces, or convert smart/straight quotes.
 
 Shortcut: Ctrl+Shift+P
 
@@ -38,12 +38,12 @@ Marks emotional cue words for a tell-vs-show review pass.
 Shortcut: Ctrl+Shift+E
 
 ### Proximity Echo Radar
-Highlights repeated words that recur too closely together.
+Highlights repeated words that recur too closely together. Includes a sensitivity slider (range 1-100, default 80) in the toolbar to adjust the target word distance checks.
 
 Shortcut: Ctrl+Shift+R
 
 ### Rhythm and Pacing
-Builds a sentence-length heatmap to help spot abrupt pacing swings and long-run sentence clusters.
+Builds a sentence-length heatmap to help spot abrupt pacing swings and long-run sentence clusters. Includes a sentence-length threshold slider (range 5-50, default 19) in the toolbar. Relies on relative thresholds for short sentences (20%) and average sentences (60%) calculated automatically.
 
 Shortcut: Ctrl+Shift+M
 
