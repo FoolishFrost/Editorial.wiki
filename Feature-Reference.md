@@ -47,6 +47,18 @@ Builds a sentence-length heatmap to help spot abrupt pacing swings and long-run 
 
 Shortcut: Ctrl+Shift+M
 
+### Cliches
+Highlights common cliché phrases in green-blue (`#80cbc4`) to help you keep descriptions fresh. The scanner loads phrases from `cliches.txt` in the installation directory, which you can customize to add or remove patterns.
+
+### Redundancies
+Identifies redundant words and double expressions (such as *completely empty*, *basic fundamentals*) in yellow (`#ffee58`). The word lists are loaded from `redundancies.txt` in the installation directory and can be customized.
+
+### Passive Voice
+Marks passive voice constructions (like *was chosen* or *were killed*) in pink (`#f06292`) to help you convert passive descriptions into active ones.
+
+### Spell Checking
+Highlights spelling errors with red squiggles in the background. Right-clicking a highlighted error opens a context menu with up to five spelling suggestions. The menu also allows you to ignore the word for the current session or add it to your custom user dictionary (`dictionary.json` in the app's configuration directory). Straight (`'`) and curly (`’`) contraction apostrophes are fully supported.
+
 ## Export
 ### Highlighted RTF
 Exports the current active analysis pass with color formatting preserved.

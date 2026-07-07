@@ -23,6 +23,10 @@ Editorial keeps the writing experience focused on fiction work while letting you
 - Emotion Catcher
 - Proximity Echo Radar
 - Rhythm and Pacing
+- Cliches
+- Redundancies
+- Passive Voice
+- Spell Checking (with inline suggestions and custom user dictionary support)
 
 Each mode can be selected from the toolbar or the Tools menu. Only one mode is active at a time.
 
