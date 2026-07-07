@@ -3,9 +3,9 @@
 Editorial is a fiction-focused desktop editor for drafting, revision, and fast style-analysis passes.
 
 ## Current Release
-- Latest release page: https://github.com/FoolishFrost/Editorial/releases/tag/v1.2.3
-- Installer download: https://github.com/FoolishFrost/Editorial/releases/download/v1.2.3/Editorial-Setup-1.2.3.exe
-- Portable download: https://github.com/FoolishFrost/Editorial/releases/download/v1.2.3/Editorial-1.2.3-portable.zip
+- Latest release page: https://github.com/FoolishFrost/Editorial/releases/tag/v1.2.4
+- Installer download: https://github.com/FoolishFrost/Editorial/releases/download/v1.2.4/Editorial-Setup-1.2.4.exe
+- Portable download: https://github.com/FoolishFrost/Editorial/releases/download/v1.2.4/Editorial-1.2.4-portable.zip
 - Source repository: https://github.com/FoolishFrost/Editorial
 
 ## Start Here
@@ -23,6 +23,7 @@ Editorial keeps the writing experience focused on fiction work while letting you
 - Emotion Catcher
 - Proximity Echo Radar
 - Rhythm and Pacing
+- Sentence Architecture
 - Cliches
 - Redundancies
 - Passive Voice
@@ -42,7 +43,7 @@ Each mode can be selected from the toolbar or the Tools menu. Only one mode is a
 - Highlighted RTF exports the current active mode with color formatting.
 - Tagged Text exports bracketed markers for modes where plain text output is meaningful.
 - Export is disabled when Editor Off is selected.
-- Rhythm and Pacing supports Highlighted RTF export, but Tagged Text is intentionally disabled because the heatmap-style sentence-length view does not translate well to plain text.
+- Rhythm and Pacing and Sentence Architecture support Highlighted RTF export, but Tagged Text is intentionally disabled because plain text tags do not translate well to their graphical representations.
 
 ## Menus At A Glance
 ### File
@@ -72,11 +73,20 @@ Each mode can be selected from the toolbar or the Tools menu. Only one mode is a
 - Emotion Catcher
 - Proximity Echo Radar
 - Rhythm and Pacing
+- Sentence Architecture
 
 ### Help
 - Docs
 - Check for Updates
 - About Editorial
+
+## Notes For 1.2.4
+- Added **Sentence Architecture** mode to target prose repetition patterns on the sentence level.
+- Implemented **Syntax Stacks** monitoring (3+ consecutive identical patterns in a 100-word moving window).
+- Re-styled stacked variants with intensified highlighting and solid outline borders.
+- Updated density heatmap to display stacked segments in brighter colors.
+- Removed "Ignore Dialogue" from the Tools menu while keeping it as a context-aware toolbar checkbox toggle.
+- Optimized syntax stack detection to run in $O(N)$ time, avoiding hangs on full-length novels.
 
 ## Notes For 1.2.3
 - Fixed cliché variation matching for inserts inside latter parts of a phrase (e.g. matching *I avoided the subject like the proverbial plague* where *proverbial* is inserted between *the* and *plague*).
@@ -84,15 +94,10 @@ Each mode can be selected from the toolbar or the Tools menu. Only one mode is a
 
 ## Notes For 1.2.2
 - Replaced the direct literal cliché phrase matcher with a spaCy-based lemmatizer Matcher.
-- Supports grammatical inflections and verb tenses (e.g. matching *avoided*, *avoiding*, *avoids* for the cliché *avoid like the plague*).
-- Allows intermediate words/pronouns/names between the key parts of the cliché phrase (e.g. matching *avoided John like the plague* or *avoiding him completely like the plague* with up to 3 optional words).
+- Supports grammatical tenses.
 
 ## Notes For 1.2.1
 - Added range sliders for real-time adjustments of Proximity Echo Radar (sensitivity) and Rhythm & Pacing (max sentence length).
-- Added full support for curly apostrophes and single quotes (`‘` and `’`) in typo and pacing analyzers, preventing incorrect contractions checks.
-- Changed ellipsis spacing tool to replace ellipsis formats with standard unspaced three-dots `...` instead of spaced `. . .`.
-- Fixed sentence boundary detection in Rhythm & Pacing so highlights end cleanly at newline characters and don't spill across the empty margins.
-- Bundled external configuration dictionaries (`cliches.txt` and `redundancies.txt`) in setup installers and portable ZIP packages.
 
 ## Version
-Current manual version: **1.2.3**.
+Current manual version: **1.2.4**.
