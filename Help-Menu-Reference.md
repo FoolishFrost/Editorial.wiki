@@ -1,0 +1,22 @@
+# Help Menu Reference
+
+The **Help** menu provides links to documentation, update checkers, and branding information.
+
+## Docs
+* **What it does**: Opens your default system web browser and navigates to the online GitHub Wiki user manual.
+* **Shortcut**: `F1`
+* **Best Use**: Instant access to usage guides, feature descriptions, and troubleshooting.
+
+## Check for Updates
+* **What it does**: Queries the public GitHub Releases API to see if a newer version of Editorial is available.
+* **Details**: Displays a pop-up showing the latest version tag, release date, and links to download the setup installer or portable ZIP archive.
+* **Privacy**: Does not transmit any local text or user data.
+
+## About Editorial
+* **What it does**: Opens a modal showing:
+  * Application version (e.g., `1.3.0`)
+  * Developer metadata (Foolish Designs, John Bowden, support email)
+  * Local Git commit hash and tag information if running from a git repository clone.
+
+---
+See also: [[Home]], [[Tools Menu Reference]]
