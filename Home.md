@@ -3,9 +3,9 @@
 Editorial is a fiction-focused desktop editor for drafting, revision, and fast style-analysis passes.
 
 ## Current Release
-- Latest release page: https://github.com/FoolishFrost/Editorial/releases/tag/v1.2.8
-- Installer download: https://github.com/FoolishFrost/Editorial/releases/download/v1.2.8/Editorial-Setup-1.2.8.exe
-- Portable download: https://github.com/FoolishFrost/Editorial/releases/download/v1.2.8/Editorial-1.2.8-portable.zip
+- Latest release page: https://github.com/FoolishFrost/Editorial/releases/tag/v1.2.9
+- Installer download: https://github.com/FoolishFrost/Editorial/releases/download/v1.2.9/Editorial-Setup-1.2.9.exe
+- Portable download: https://github.com/FoolishFrost/Editorial/releases/download/v1.2.9/Editorial-1.2.9-portable.zip
 - Source repository: https://github.com/FoolishFrost/Editorial
 
 ## Start Here
@@ -80,6 +80,10 @@ Each mode can be selected from the toolbar or the Tools menu. Only one mode is a
 - Check for Updates
 - About Editorial
 
+## Notes For 1.2.9
+- Refined dialogue ignoring logic inside the Sentence Architecture tool: when "Ignore Dialogue" is active, highlight tag ranges are automatically trimmed to **exclude** any leading or trailing quoted speech.
+- This ensures dialogue-only clauses are completely unhighlighted, and mixed sentences (e.g. Dialogue + Narrative) highlight only the narrative parts.
+
 ## Notes For 1.2.8
 - Fixed dialogue filtering logic under "Ignore Dialogue" checkbox options so that dialogue-only sentences (e.g. `"What?"` or `"Yes."`) are completely ignored instead of mistakenly highlighted as Fragments.
 
@@ -117,4 +121,4 @@ Each mode can be selected from the toolbar or the Tools menu. Only one mode is a
 - Added range sliders for real-time adjustments of Proximity Echo Radar (sensitivity) and Rhythm & Pacing (max sentence length).
 
 ## Version
-Current manual version: **1.2.8**.
+Current manual version: **1.2.9**.
