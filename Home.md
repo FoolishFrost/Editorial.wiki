@@ -3,9 +3,9 @@
 Editorial is a fiction-focused desktop editor for drafting, revision, and fast style-analysis passes.
 
 ## Current Release
-- Latest release page: https://github.com/FoolishFrost/Editorial/releases/tag/v1.2.7
-- Installer download: https://github.com/FoolishFrost/Editorial/releases/download/v1.2.7/Editorial-Setup-1.2.7.exe
-- Portable download: https://github.com/FoolishFrost/Editorial/releases/download/v1.2.7/Editorial-1.2.7-portable.zip
+- Latest release page: https://github.com/FoolishFrost/Editorial/releases/tag/v1.2.8
+- Installer download: https://github.com/FoolishFrost/Editorial/releases/download/v1.2.8/Editorial-Setup-1.2.8.exe
+- Portable download: https://github.com/FoolishFrost/Editorial/releases/download/v1.2.8/Editorial-1.2.8-portable.zip
 - Source repository: https://github.com/FoolishFrost/Editorial
 
 ## Start Here
@@ -80,6 +80,9 @@ Each mode can be selected from the toolbar or the Tools menu. Only one mode is a
 - Check for Updates
 - About Editorial
 
+## Notes For 1.2.8
+- Fixed dialogue filtering logic under "Ignore Dialogue" checkbox options so that dialogue-only sentences (e.g. `"What?"` or `"Yes."`) are completely ignored instead of mistakenly highlighted as Fragments.
+
 ## Notes For 1.2.7
 - Added interactive click-to-toggle highlighting on the Sentence Architecture status bar legend keys, allowing writers to filter specific sentence structures.
 - Displayed sentence count metrics directly inside the legend's colored button widgets.
@@ -114,4 +117,4 @@ Each mode can be selected from the toolbar or the Tools menu. Only one mode is a
 - Added range sliders for real-time adjustments of Proximity Echo Radar (sensitivity) and Rhythm & Pacing (max sentence length).
 
 ## Version
-Current manual version: **1.2.7**.
+Current manual version: **1.2.8**.
