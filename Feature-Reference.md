@@ -48,12 +48,13 @@ Builds a sentence-length heatmap to help spot abrupt pacing swings and long-run 
 Shortcut: Ctrl+Shift+M
 
 ### Sentence Architecture
-Highlights the structural blueprint of your prose to help vary sentence construction and prevent monotone patterns. Registers five specific structural targets:
-- **Subject-First Opener**: Sentences starting directly with the subject (and optional simple adverbs/conjunctions) followed by a verb.
+Highlights the structural blueprint of your prose to help vary sentence construction and prevent monotone patterns. Registers six specific structural targets:
+- **Subject-First Opener**: Sentences starting directly with the subject (and optional simple adverbs/conjunctions) followed by a verb. Excludes complex sentences with varied subordinate clauses.
 - **Participial Launch**: Introductory phrases starting with present participles (`-ing`).
 - **Contextual Lead**: Prepositional setting orientations or front-loaded temporal noun phrases (like *The moment...*).
 - **Echoing Hinge**: Symmetrical compound structures connected by coordinating conjunctions (*but*, *and*).
 - **Simultaneous Setup**: Chronologies front-loaded with sub-conjunctions (*As*, *When*, *While*).
+- **Fragment**: Incomplete thoughts, noun phrases, dropped-subject verbal sequences, or elliptical clauses.
 
 If 3 or more sentences of the exact same structural archetype appear consecutively within a **100-word moving window**, they trigger a **Syntax Stack** alert: the inline highlights gain a solid border outline, and the right-hand density sidebar draws a dense, bright band of color to highlight the monotony. Includes a toolbar checkbox option to **Ignore Dialogue** text inside quotes during analysis.
 

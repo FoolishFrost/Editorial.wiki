@@ -3,9 +3,9 @@
 Editorial is a fiction-focused desktop editor for drafting, revision, and fast style-analysis passes.
 
 ## Current Release
-- Latest release page: https://github.com/FoolishFrost/Editorial/releases/tag/v1.2.4
-- Installer download: https://github.com/FoolishFrost/Editorial/releases/download/v1.2.4/Editorial-Setup-1.2.4.exe
-- Portable download: https://github.com/FoolishFrost/Editorial/releases/download/v1.2.4/Editorial-1.2.4-portable.zip
+- Latest release page: https://github.com/FoolishFrost/Editorial/releases/tag/v1.2.5
+- Installer download: https://github.com/FoolishFrost/Editorial/releases/download/v1.2.5/Editorial-Setup-1.2.5.exe
+- Portable download: https://github.com/FoolishFrost/Editorial/releases/download/v1.2.5/Editorial-1.2.5-portable.zip
 - Source repository: https://github.com/FoolishFrost/Editorial
 
 ## Start Here
@@ -80,6 +80,13 @@ Each mode can be selected from the toolbar or the Tools menu. Only one mode is a
 - Check for Updates
 - About Editorial
 
+## Notes For 1.2.5
+- Added the **Fragment** sentence archetype (`arch_fragment`) to identify incomplete structures and dropped-subject sequences.
+- Refined the **Subject-First Opener** complexity rules to target only simple structures and avoid false alarms on complex subordinate clauses.
+- Re-mapped Simultaneous Setup to Sage Green, and Fragments to Pale Grey.
+- Updated status bar legend key to display all 6 active keys.
+- Expanded RTF export configurations to fully support all 6 normal and stacked archetypes.
+
 ## Notes For 1.2.4
 - Added **Sentence Architecture** mode to target prose repetition patterns on the sentence level.
 - Implemented **Syntax Stacks** monitoring (3+ consecutive identical patterns in a 100-word moving window).
@@ -89,15 +96,13 @@ Each mode can be selected from the toolbar or the Tools menu. Only one mode is a
 - Optimized syntax stack detection to run in $O(N)$ time, avoiding hangs on full-length novels.
 
 ## Notes For 1.2.3
-- Fixed cliché variation matching for inserts inside latter parts of a phrase (e.g. matching *I avoided the subject like the proverbial plague* where *proverbial* is inserted between *the* and *plague*).
-- Allows up to 2 optional words between any consecutive pair of lemmas inside a cliché phrase.
+- Fixed cliché variation matching for inserts inside latter parts of a phrase.
 
 ## Notes For 1.2.2
 - Replaced the direct literal cliché phrase matcher with a spaCy-based lemmatizer Matcher.
-- Supports grammatical tenses.
 
 ## Notes For 1.2.1
 - Added range sliders for real-time adjustments of Proximity Echo Radar (sensitivity) and Rhythm & Pacing (max sentence length).
 
 ## Version
-Current manual version: **1.2.4**.
+Current manual version: **1.2.5**.
