@@ -3,9 +3,9 @@
 Editorial is a fiction-focused desktop editor for drafting, revision, and fast style-analysis passes.
 
 ## Current Release
-- Latest release page: https://github.com/FoolishFrost/Editorial/releases/tag/v1.2.9
-- Installer download: https://github.com/FoolishFrost/Editorial/releases/download/v1.2.9/Editorial-Setup-1.2.9.exe
-- Portable download: https://github.com/FoolishFrost/Editorial/releases/download/v1.2.9/Editorial-1.2.9-portable.zip
+- Latest release page: https://github.com/FoolishFrost/Editorial/releases/tag/v1.3.0
+- Installer download: https://github.com/FoolishFrost/Editorial/releases/download/v1.3.0/Editorial-Setup-1.3.0.exe
+- Portable download: https://github.com/FoolishFrost/Editorial/releases/download/v1.3.0/Editorial-1.3.0-portable.zip
 - Source repository: https://github.com/FoolishFrost/Editorial
 
 ## Start Here
@@ -80,6 +80,11 @@ Each mode can be selected from the toolbar or the Tools menu. Only one mode is a
 - Check for Updates
 - About Editorial
 
+## Notes For 1.3.0
+- Refactored `editorial.py` by extracting static configurations, theme parameters, and export logic into `editorial_config.py` and `editorial_export.py`.
+- Fixed formatting state issues (like "Clean Whitespace" and quote conversions) resetting the cursor position and scroll view to the top.
+- Fixed layout indentation and spelling checker updates being disabled after formatting changes.
+
 ## Notes For 1.2.9
 - Refined dialogue ignoring logic inside the Sentence Architecture tool: when "Ignore Dialogue" is active, highlight tag ranges are automatically trimmed to **exclude** any leading or trailing quoted speech.
 - This ensures dialogue-only clauses are completely unhighlighted, and mixed sentences (e.g. Dialogue + Narrative) highlight only the narrative parts.
@@ -121,4 +126,4 @@ Each mode can be selected from the toolbar or the Tools menu. Only one mode is a
 - Added range sliders for real-time adjustments of Proximity Echo Radar (sensitivity) and Rhythm & Pacing (max sentence length).
 
 ## Version
-Current manual version: **1.2.9**.
+Current manual version: **1.3.0**.
