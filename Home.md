@@ -3,9 +3,9 @@
 Editorial is a fiction-focused desktop editor for drafting, revision, and fast style-analysis passes.
 
 ## Current Release
-- Latest release page: https://github.com/FoolishFrost/Editorial/releases/tag/v1.2.5
-- Installer download: https://github.com/FoolishFrost/Editorial/releases/download/v1.2.5/Editorial-Setup-1.2.5.exe
-- Portable download: https://github.com/FoolishFrost/Editorial/releases/download/v1.2.5/Editorial-1.2.5-portable.zip
+- Latest release page: https://github.com/FoolishFrost/Editorial/releases/tag/v1.2.6
+- Installer download: https://github.com/FoolishFrost/Editorial/releases/download/v1.2.6/Editorial-Setup-1.2.6.exe
+- Portable download: https://github.com/FoolishFrost/Editorial/releases/download/v1.2.6/Editorial-1.2.6-portable.zip
 - Source repository: https://github.com/FoolishFrost/Editorial
 
 ## Start Here
@@ -80,6 +80,10 @@ Each mode can be selected from the toolbar or the Tools menu. Only one mode is a
 - Check for Updates
 - About Editorial
 
+## Notes For 1.2.6
+- Updated highlighting colors to brighter, higher-contrast variants to ensure active tags and stack borders are clearly visible on dark theme backgrounds.
+- Verified and finalized the structural exclusion logic for complex subordinate sentences to prevent false alerts on well-crafted, varied prose.
+
 ## Notes For 1.2.5
 - Added the **Fragment** sentence archetype (`arch_fragment`) to identify incomplete structures and dropped-subject sequences.
 - Refined the **Subject-First Opener** complexity rules to target only simple structures and avoid false alarms on complex subordinate clauses.
@@ -105,4 +109,4 @@ Each mode can be selected from the toolbar or the Tools menu. Only one mode is a
 - Added range sliders for real-time adjustments of Proximity Echo Radar (sensitivity) and Rhythm & Pacing (max sentence length).
 
 ## Version
-Current manual version: **1.2.5**.
+Current manual version: **1.2.6**.
