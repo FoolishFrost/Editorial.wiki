@@ -2,6 +2,13 @@
 
 Historical release notes for Editorial desktop builds.
 
+## Notes For 1.3.4
+- Added interactive word set highlighting to the **N-gram Scan** tool: clicking any row in the Top Single Words, Top Word Pairs, or Top Word Triples trees now highlights all matching occurrences in the document.
+- Mutual Selection Exclusion: Selection is synced across the single, double, and triple word lists, automatically clearing selections in other lists on click.
+- Gutter Line Heatmap: Displays occurrence ticks in the left-side density map instantly, allowing click-to-scroll navigation.
+- Responsive Asynchronous Rendering: Large highlight counts are loaded progressively in background chunks to ensure the main GUI thread remains completely fluid.
+- Clean state cleanup when changing editor modes or running new scans.
+
 ## Notes For 1.3.0
 - Refactored `editorial.py` by extracting static configurations, theme parameters, and export logic into `editorial_config.py` and `editorial_export.py`.
 - Fixed formatting state issues (like "Clean Whitespace" and quote conversions) resetting the cursor position and scroll view to the top.

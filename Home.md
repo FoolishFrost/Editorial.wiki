@@ -3,9 +3,9 @@
 Editorial is a fiction-focused desktop editor for drafting, revision, and fast style-analysis passes.
 
 ## Current Release
-- Latest release page: https://github.com/FoolishFrost/Editorial/releases/tag/v1.3.0
-- Installer download: https://github.com/FoolishFrost/Editorial/releases/download/v1.3.0/Editorial-Setup-1.3.0.exe
-- Portable download: https://github.com/FoolishFrost/Editorial/releases/download/v1.3.0/Editorial-1.3.0-portable.zip
+- Latest release page: https://github.com/FoolishFrost/Editorial/releases/tag/v1.3.4
+- Installer download: https://github.com/FoolishFrost/Editorial/releases/download/v1.3.4/Editorial-Setup-1.3.4.exe
+- Portable download: https://github.com/FoolishFrost/Editorial/releases/download/v1.3.4/Editorial-1.3.4-portable.zip
 - Release notes: [[Release Notes]]
 - Source repository: https://github.com/FoolishFrost/Editorial
 
@@ -36,15 +36,16 @@ Editorial keeps the writing experience focused on fiction work while letting you
 - [Redundancies](Tools-Menu-Reference#10-redundancies)
 - [Passive Voice](Tools-Menu-Reference#11-passive-voice)
 - [Spell Checking](Tools-Menu-Reference#12-spell-checking) (with inline suggestions and custom user dictionary support)
+- [N-gram Scan](Tools-Menu-Reference#13-n-gram-scan) (phrase repetition frequencies and occurrence heatmap navigation)
 
 Each mode can be selected from the toolbar or the Tools menu. Only one mode is active at a time.
 
 ## Typical Workflow
 1. Open or paste your draft.
-2. Pick an analysis mode from the toolbar or Tools menu.
+2. Pick an analysis mode from the toolbar or Tools menu, or click N-gram Scan.
 3. Review highlights and left-gutter markers.
 4. Edit the text.
-5. Click Update when the mode indicates the analysis needs to be refreshed.
+5. Click Update or refresh when the mode indicates the analysis needs to be refreshed.
 6. Export the current pass if you need to share or archive the result.
 
 ## Export Behavior
@@ -89,4 +90,4 @@ Each mode can be selected from the toolbar or the Tools menu. Only one mode is a
 - About Editorial
 
 ## Version
-Current manual version: **1.3.0**.
+Current manual version: **1.3.4**.

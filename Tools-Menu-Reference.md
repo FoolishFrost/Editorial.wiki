@@ -138,4 +138,14 @@ Editorial features twelve distinct analysis modes. To minimize lag, highlight pa
   * Keep spelling active to catch typos during writing. The dictionary supports smart apostrophe contractions.
 
 ---
+
+## 13. N-gram Scan
+* **What it does**: Scans the text to count frequency occurrences of single words, word pairs (2-grams), and word triples (3-grams) to help writers find overused word sets and repetitive phrasing.
+* **How it works**: Accessible via the **N-gram Scan** button on the far right of the toolbar. Clicking any entry in the top single, pair, or triple lists highlights all matches in the editor and displays instant horizontal lines on the left density gutter.
+* **Best-Use Guidelines**:
+  * Clicking gutter lines instantly scrolls to that page position.
+  * Highlights render progressively in the background, updating a percentage status on the status bar, preventing GUI freeze on large novels.
+  * Clicking `(none)` or switching to another analysis mode clears the selections.
+
+---
 See also: [[Home]], [[File Menu Reference]], [[Edit Menu Reference]]
