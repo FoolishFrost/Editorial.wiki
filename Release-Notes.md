@@ -2,6 +2,13 @@
 
 Historical release notes for Editorial desktop builds.
 
+## Notes For 1.3.10
+- **Blazing Fast Heatmaps**: Gutter heatmaps now load instantly across all editing modes.
+- **Smooth Scrolling in Word Filter**: Word Filter redraws smoothly without editor freezes or lag by moving from synchronous displayline counts to instant character-space calculations.
+- **Clean Sentence Architecture Heatmap**: The prose structural heatmap now displays a high-contrast pixel barcode showing the predominant structural archetype at each line using vibrant, distinct spectrum colors without blinding white-out blocks.
+- **SVO Overuse Balancing**: Implemented Weighted Predominance logic (0.3 weight for Subject-First) to prevent default Subject-First sentences from drowning out rarer and more stylistically interesting structures.
+- **Legible Prose Highlights**: Reverted stacked tag styling differences to match normal tags in the text view, ensuring highlights remain readable.
+
 ## Notes For 1.3.4
 - Added interactive word set highlighting to the **N-gram Scan** tool: clicking any row in the Top Single Words, Top Word Pairs, or Top Word Triples trees now highlights all matching occurrences in the document.
 - Mutual Selection Exclusion: Selection is synced across the single, double, and triple word lists, automatically clearing selections in other lists on click.

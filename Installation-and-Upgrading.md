@@ -1,19 +1,19 @@
 # Installation and Upgrading
 
 ## Downloads
-- Installer: https://github.com/FoolishFrost/Editorial/releases/download/v1.3.0/Editorial-Setup-1.3.0.exe
-- Portable ZIP: https://github.com/FoolishFrost/Editorial/releases/download/v1.3.0/Editorial-1.3.0-portable.zip
-- Release page: https://github.com/FoolishFrost/Editorial/releases/tag/v1.3.0
+- Installer: https://github.com/FoolishFrost/Editorial/releases/download/v1.3.10/Editorial-Setup-1.3.10.exe
+- Portable ZIP: https://github.com/FoolishFrost/Editorial/releases/download/v1.3.10/Editorial-1.3.10-portable.zip
+- Release page: https://github.com/FoolishFrost/Editorial/releases/tag/v1.3.10
 
 ## Install With the Installer
-1. Download Editorial-Setup-1.3.0.exe.
+1. Download Editorial-Setup-1.3.10.exe.
 2. Run the installer.
 3. Accept any Windows prompts you trust for this release.
 4. Finish setup.
 5. Launch Editorial from the Start Menu or desktop shortcut.
 
 ## Use the Portable Build
-1. Download Editorial-1.3.0-portable.zip.
+1. Download Editorial-1.3.10-portable.zip.
 2. Extract the ZIP to a folder you control.
 3. Run Editorial.exe from the extracted folder.
 
