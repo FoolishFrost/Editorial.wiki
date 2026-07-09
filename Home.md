@@ -18,6 +18,7 @@ Editorial is a fiction-focused desktop editor for drafting, revision, and fast s
 - [[File Menu Reference]]
 - [[Edit Menu Reference]]
 - [[View Menu Reference]]
+- [[Punctuation Menu Reference]]
 - [[Tools Menu Reference]]
 - [[Help Menu Reference]]
 
@@ -31,10 +32,10 @@ Editorial keeps the writing experience focused on fiction work while letting you
 - [Emotion Catcher](Tools-Menu-Reference#5-emotion-catcher)
 - [Proximity Echo Radar](Tools-Menu-Reference#6-proximity-echo-radar)
 - [Rhythm and Pacing](Tools-Menu-Reference#7-rhythm-and-pacing)
-- [Sentence Architecture](Tools-Menu-Reference#8-sentence-architecture)
-- [Cliches](Tools-Menu-Reference#9-cliches)
-- [Redundancies](Tools-Menu-Reference#10-redundancies)
-- [Passive Voice](Tools-Menu-Reference#11-passive-voice)
+- [Cliches](Tools-Menu-Reference#8-cliches)
+- [Redundancies](Tools-Menu-Reference#9-redundancies)
+- [Passive Voice](Tools-Menu-Reference#10-passive-voice)
+- [Sentence Architecture](Tools-Menu-Reference#11-sentence-architecture)
 - [Spell Checking](Tools-Menu-Reference#12-spell-checking) (with inline suggestions and custom user dictionary support)
 - [N-gram Scan](Tools-Menu-Reference#13-n-gram-scan) (phrase repetition frequencies and occurrence heatmap navigation)
 
@@ -73,6 +74,11 @@ Each mode can be selected from the toolbar or the Tools menu. Only one mode is a
 - Indent First Line
 - Zoom In / Zoom Out
 
+### Punctuation
+- Convert to Smart Quotes / Straight Quotes
+- Convert Ellipses to Standard / Character
+- Clean Whitespace
+
 ### Tools
 - Editor Off
 - Filter Words
@@ -81,8 +87,15 @@ Each mode can be selected from the toolbar or the Tools menu. Only one mode is a
 - Dialogue Tags
 - Emotion Catcher
 - Proximity Echo Radar
-- Rhythm and Pacing
+- Rhythm & Pacing
+- Cliches
+- Redundancies
+- Passive Voice
 - Sentence Architecture
+- Spelling Checker
+- Refresh
+- Set POV Names...
+- Word Count...
 
 ### Help
 - Docs

@@ -82,7 +82,35 @@ Editorial features twelve distinct analysis modes. To minimize lag, highlight pa
 
 ---
 
-## 8. Sentence Architecture
+## 8. Cliches
+* **What it does**: Highlights cliché phrases to encourage fresh descriptions.
+* **How it works**: Loads cliché patterns from `cliches.txt` and highlights matches in green-blue.
+* **Best-Use Guidelines**:
+  * Clichés (e.g., *cold as ice*, *white as a sheet*) read as lazy writing.
+  * Rewrite them using unique, character-focused descriptions.
+
+---
+
+## 9. Redundancies
+* **What it does**: Flags double expressions and wordy combinations.
+* **How it works**: Matches phrases from `redundancies.txt` and highlights in yellow.
+* **Best-Use Guidelines**:
+  * Remove redundant words to tighten your sentences.
+  * Instead of: *"completely empty"*, write: *"empty"*.
+  * Instead of: *"joined together"*, write: *"joined"*.
+
+---
+
+## 10. Passive Voice
+* **What it does**: Highlights passive verbs.
+* **How it works**: Flags combinations of helper verbs and past participles (e.g., *was chosen*, *were killed*).
+* **Best-Use Guidelines**:
+  * Passive voice distances the reader from the actor.
+  * Instead of: *"The key was stolen by Jack"*, write: *"Jack stole the key"*.
+
+---
+
+## 11. Sentence Architecture
 * **What it does**: Identifies grammatical sentence openers to catch repetition traps.
 * **How it works**: Categorizes and colors the five primary grammatical setups:
   * **Subject-First Opener** (Steel Blue): Subject pronoun/proper noun + verb (e.g., *She grabbed the sword.*).
@@ -96,34 +124,6 @@ Editorial features twelve distinct analysis modes. To minimize lag, highlight pa
   * Use the gutter heatmap to see the distribution of sentence opener types: if large sections of the heatmap are a single solid color (such as blue), it indicates a lack of structural variety.
   * Check **Ignore Dialogue** to focus exclusively on narrative prose structure.
 * **Shortcut**: `Ctrl+Shift+A`
-
----
-
-## 9. Cliches
-* **What it does**: Highlights cliché phrases to encourage fresh descriptions.
-* **How it works**: Loads cliché patterns from `cliches.txt` and highlights matches in green-blue.
-* **Best-Use Guidelines**:
-  * Clichés (e.g., *cold as ice*, *white as a sheet*) read as lazy writing.
-  * Rewrite them using unique, character-focused descriptions.
-
----
-
-## 10. Redundancies
-* **What it does**: Flags double expressions and wordy combinations.
-* **How it works**: Matches phrases from `redundancies.txt` and highlights in yellow.
-* **Best-Use Guidelines**:
-  * Remove redundant words to tighten your sentences.
-  * Instead of: *"completely empty"*, write: *"empty"*.
-  * Instead of: *"joined together"*, write: *"joined"*.
-
----
-
-## 11. Passive Voice
-* **What it does**: Highlights passive verbs.
-* **How it works**: Flags combinations of helper verbs and past participles (e.g., *was chosen*, *were killed*).
-* **Best-Use Guidelines**:
-  * Passive voice distances the reader from the actor.
-  * Instead of: *"The key was stolen by Jack"*, write: *"Jack stole the key"*.
 
 ---
 
@@ -147,4 +147,4 @@ Editorial features twelve distinct analysis modes. To minimize lag, highlight pa
   * Clicking `(none)` or switching to another analysis mode clears the selections.
 
 ---
-See also: [[Home]], [[File Menu Reference]], [[Edit Menu Reference]]
+See also: [[Home]], [[File Menu Reference]], [[Edit Menu Reference]], [[Punctuation Menu Reference]]
