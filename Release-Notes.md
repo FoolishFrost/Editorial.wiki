@@ -7,7 +7,7 @@ Historical release notes for Editorial desktop builds.
 - **Smooth Scrolling in Word Filter**: Word Filter redraws smoothly without editor freezes or lag by moving from synchronous displayline counts to instant character-space calculations.
 - **Clean Sentence Architecture Heatmap**: The prose structural heatmap now displays a high-contrast pixel barcode showing the predominant structural archetype at each line using vibrant, distinct spectrum colors without blinding white-out blocks.
 - **SVO Overuse Balancing**: Implemented Weighted Predominance logic (0.3 weight for Subject-First) to prevent default Subject-First sentences from drowning out rarer and more stylistically interesting structures.
-- **Legible Prose Highlights**: Reverted stacked tag styling differences to match normal tags in the text view, ensuring highlights remain readable.
+- **Syntax Stacks Removal**: Removed the separate visual warning outline and text color alterations for "Syntax Stacks" (three-in-a-row opener repetitions) in the editor text view, keeping standard, readable background highlights and simplifying the layout.
 
 ## Notes For 1.3.4
 - Added interactive word set highlighting to the **N-gram Scan** tool: clicking any row in the Top Single Words, Top Word Pairs, or Top Word Triples trees now highlights all matching occurrences in the document.

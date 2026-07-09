@@ -91,10 +91,9 @@ Editorial features twelve distinct analysis modes. To minimize lag, highlight pa
   * **Echoing Hinge** (Terracotta): Balanced compound sentences with conjunctions (e.g., *The blade struck, and pain flared.*).
   * **Simultaneous Setup** (Sage Green): Introductory synchronizers (e.g., *As the beast turned, Ali...*).
   * **Fragment** (Slate Grey): Incomplete grammatical structures (e.g., *Right.*).
-* **Syntax Stacks**: Stacking 3+ identical patterns in a 100-word moving window triggers a **Syntax Stack**: the highlights gain a thick border outline, and the right-hand heatmap shows a dense stripe.
 * **Best-Use Guidelines**:
-  * Repetition of the same sentence shape creates a monotonous, rocking cadence.
-  * Break up syntax stacks by rewording at least one sentence in the block (e.g., convert a Subject-First into a Contextual Lead or split an Echoing Hinge).
+  * Repetition of the same sentence shape creates a monotonous, rocking cadence. Sentence Architecture highlights make these structural patterns visible at a glance.
+  * Use the gutter heatmap to see the distribution of sentence opener types: if large sections of the heatmap are a single solid color (such as blue), it indicates a lack of structural variety.
   * Check **Ignore Dialogue** to focus exclusively on narrative prose structure.
 * **Shortcut**: `Ctrl+Shift+A`
 
