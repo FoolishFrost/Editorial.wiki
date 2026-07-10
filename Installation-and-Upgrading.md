@@ -37,4 +37,4 @@ Use Help -> Check for Updates to compare your current app version with the lates
 - The portable ZIP is useful if you cannot or do not want to install the app system-wide.
 - Editorial releases are unsigned, so SmartScreen or browser download warnings can appear on newly published builds.
 
-See also: [[Troubleshooting]] and [[Home]].
+See also: [[Troubleshooting]], [[Compiling with Python]], and [[Home]].

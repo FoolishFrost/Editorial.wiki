@@ -10,5 +10,6 @@
 
 ### General Information
 - [[Installation and Upgrading]]
+- [[Compiling with Python]]
 - [[Release Notes]]
 - [[Troubleshooting]]

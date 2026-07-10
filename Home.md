@@ -11,6 +11,7 @@ Editorial is a fiction-focused desktop editor for drafting, revision, and fast s
 
 ## Start Here
 - [[Installation and Upgrading]]
+- [[Compiling with Python]]
 - [[Release Notes]]
 - [[Troubleshooting]]
 
