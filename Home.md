@@ -3,9 +3,9 @@
 Editorial is a fiction-focused desktop editor for drafting, revision, and fast style-analysis passes.
 
 ## Current Release
-- Latest release page: https://github.com/FoolishFrost/Editorial/releases/tag/v1.3.10
-- Installer download: https://github.com/FoolishFrost/Editorial/releases/download/v1.3.10/Editorial-Setup-1.3.10.exe
-- Portable download: https://github.com/FoolishFrost/Editorial/releases/download/v1.3.10/Editorial-1.3.10-portable.zip
+- Latest release page: https://github.com/FoolishFrost/Editorial/releases/tag/v1.3.11
+- Installer download: https://github.com/FoolishFrost/Editorial/releases/download/v1.3.11/Editorial-Setup-1.3.11.exe
+- Portable download: https://github.com/FoolishFrost/Editorial/releases/download/v1.3.11/Editorial-1.3.11-portable.zip
 - Release notes: [[Release Notes]]
 - Source repository: https://github.com/FoolishFrost/Editorial
 
@@ -103,4 +103,4 @@ Each mode can be selected from the toolbar or the Tools menu. Only one mode is a
 - About Editorial
 
 ## Version
-Current manual version: **1.3.10**.
+Current manual version: **1.3.11**.

@@ -2,6 +2,14 @@
 
 Historical release notes for Editorial desktop builds.
 
+## Notes For 1.3.11
+- **Offline Context-Sensitive Help**: Replaced online wiki documentation references inside the app with a fully offline-capable set of local help files.
+- **Direct Context Buttons**: Added flat `ⓘ` info buttons next to the Editorial Mode dropdown and in the N-gram Scan panel that open the corresponding manual section instantly.
+- **Menu Reference Dropdown**: Added a new Menu Reference cascade under the Help menu to jump directly to specific menu docs.
+- **Top Menu High-Contrast Toggles**: Adjusted the native menu text checkmarks to use the high-contrast light theme text color (`#cdd6f4`) on dark backgrounds, resolving illegible dark-on-dark ticks.
+- **Clean Tool Mode Indicators**: Removed redundant custom bullet markers (`● `) prefixing Tools menu labels, relying exclusively on native checked radio button indicators.
+- **Saturated Toolbar Tooltips**: Implemented hover descriptions matching the dark Catppuccin palette next to help controls.
+
 ## Notes For 1.3.10
 - **Blazing Fast Heatmaps**: Gutter heatmaps now load instantly across all editing modes.
 - **Smooth Scrolling in Word Filter**: Word Filter redraws smoothly without editor freezes or lag by moving from synchronous displayline counts to instant character-space calculations.
