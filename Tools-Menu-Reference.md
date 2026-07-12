@@ -132,9 +132,11 @@ Editorial features twelve distinct analysis modes. To minimize lag, highlight pa
 * **How it works**: Highlights errors with red squiggles. Right-clicking a word opens a menu with:
   * Up to five suggestions.
   * **Add to Dictionary**: Saves the word to `custom_dictionary.json` permanently.
+  * **Add to POV Names**: Adds the word to the POV character names list, allowing it to be ignored by spell checking and analyzed under the Filter Words mode contextually.
   * **Ignore Word**: Ignores the spelling for the current session.
 * **Best-Use Guidelines**:
   * Keep spelling active to catch typos during writing. The dictionary supports smart apostrophe contractions.
+  * Character names added to the **POV Settings** are automatically ignored by the spelling checker globally.
 
 ---
 

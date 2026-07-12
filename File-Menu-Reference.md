@@ -22,6 +22,11 @@ The **File** menu handles core document operations, custom formatting compilers,
 * **Shortcut**: `Ctrl+Shift+S`
 * **Best Use**: Useful for creating versioned draft checkpoints (e.g., `Draft_Ch1_v2.txt`).
 
+## Settings
+* **What it does**: Opens the Settings dialog to configure spelling checker options, editor mode settings, and POV configurations.
+* **Shortcut**: None
+* **Best Use**: Customize deep preferences (like custom spelling words, Echo Radar sensitivity ranges, Pacing limits, dialogue ignoring settings, and POV names/settings) with persistent saving.
+
 ---
 
 ## Export Actions

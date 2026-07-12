@@ -2,6 +2,12 @@
 
 Historical release notes for Editorial desktop builds.
 
+## Notes For 1.3.16
+* **POV Settings Consolidation**: Combined the POV pronoun filter and character names list under a single unified "POV Settings" tab.
+* **POV Names List Redesign**: Changed the character names input from a comma-separated string to an interactive Listbox design with scrollbar and Add/Remove buttons.
+* **Right-Click Integration**: Added an "Add to POV Names" action to the right-click spellchecking context menu.
+* **Spellcheck Ignored Names**: The spelling checker now automatically ignores all character names added to the POV settings list.
+
 ## Notes For 1.3.14
 * **Modularized Subsystems**: Extracted spelling, find/replace, text formatting, and n-gram counting into clean, dedicated modules (`spellcheck_subsystem.py`, `formatting_subsystem.py`, `ngram_subsystem.py`, `search_subsystem.py`).
 * **Clean Mode Scripts**: Extracted all 11 editing analysis modes (Echo Radar, Pacing, Cliches, etc.) into separate, lightweight scripts.

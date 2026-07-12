@@ -104,4 +104,4 @@ Each mode can be selected from the toolbar or the Tools menu. Only one mode is a
 - About Editorial
 
 ## Version
-Current manual version: **1.3.11**.
+Current manual version: **1.3.16**.
