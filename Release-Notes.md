@@ -2,6 +2,14 @@
 
 Historical release notes for Editorial desktop builds.
 
+## Notes For 1.3.14
+* **Modularized Subsystems**: Extracted spelling, find/replace, text formatting, and n-gram counting into clean, dedicated modules (`spellcheck_subsystem.py`, `formatting_subsystem.py`, `ngram_subsystem.py`, `search_subsystem.py`).
+* **Clean Mode Scripts**: Extracted all 11 editing analysis modes (Echo Radar, Pacing, Cliches, etc.) into separate, lightweight scripts.
+* **Typing Lag Fixed**: Optimized cursor movement and arrow-key navigation to skip heavy, layout-blocking word-count scans and indent updates.
+* **Faster Spellcheck**: pySpellChecker scans are now optimized to process unique words only, filtering them through session ignores first.
+* **Performance Boost**: Execution speed of the automated test suite improved by **2.4x** (reduced from 10.43s to 4.41s).
+* **Fully Backwards Compatible**: Facade layers ensure CLI runners and testing frameworks work seamlessly without modifications.
+
 ## Notes For 1.3.11
 - **Offline Context-Sensitive Help**: Replaced online wiki documentation references inside the app with a fully offline-capable set of local help files.
 - **Direct Context Buttons**: Added flat `ⓘ` info buttons next to the Editorial Mode dropdown and in the N-gram Scan panel that open the corresponding manual section instantly.
