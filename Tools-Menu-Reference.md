@@ -6,7 +6,7 @@ Editorial features thirteen distinct analysis modes. To minimize lag, highlight 
 
 ## 1. Filter Words
 * **What it does**: Highlights sensory and narrative filter words (e.g. *saw*, *heard*, *felt*, *thought*, *knew*, *realized*, *noticed*).
-* **How it works**: Uses the **POV selection dropdown** in the toolbar. Highlights occurrences in red when the POV subject pronoun is present in the context, and in purple for a broader legacy scan.
+* **How it works**: Uses the **POV selection dropdown** in the toolbar. Highlights occurrences in red when the POV subject pronoun is present in the context, and in purple for a legacy scan. The sensory filter verbs are fully customizable under the **Mode Lists** tab in Settings.
 * **Best-Use Guidelines**:
   * Filtering places a barrier between the reader and the character's immediate experience.
   * Instead of: *"She heard the floorboard creak"* (filtered), write: *"The floorboard creaked"* (direct).
@@ -49,7 +49,7 @@ Editorial features thirteen distinct analysis modes. To minimize lag, highlight 
 
 ## 5. Emotion Catcher
 * **What it does**: Highlights abstract "tells" of emotions (e.g. *angry*, *terrified*, *sorrow*, *elated*).
-* **How it works**: Highlights target words in red to locate points where feelings are told rather than shown.
+* **How it works**: Highlights target words in red to locate points where feelings are told rather than shown. The emotional terms are fully customizable under the **Mode Lists** tab in Settings.
 * **Best-Use Guidelines**:
   * Show character emotion through physical symptoms, body language, or actions.
   * Instead of: *"He was terrified"*, write: *"His mouth went dry. He reached for the latch, his fingers trembling."*
@@ -84,7 +84,7 @@ Editorial features thirteen distinct analysis modes. To minimize lag, highlight 
 
 ## 8. Cliches
 * **What it does**: Highlights cliché phrases to encourage fresh descriptions.
-* **How it works**: Loads cliché patterns from `cliches.txt` and highlights matches in green-blue.
+* **How it works**: Highlights matches in green-blue using patterns defined in settings under the **Mode Lists** tab (or via the `cliches.txt` file).
 * **Best-Use Guidelines**:
   * Clichés (e.g., *cold as ice*, *white as a sheet*) read as lazy writing.
   * Rewrite them using unique, character-focused descriptions.
@@ -93,7 +93,7 @@ Editorial features thirteen distinct analysis modes. To minimize lag, highlight 
 
 ## 9. Redundancies
 * **What it does**: Flags double expressions and wordy combinations.
-* **How it works**: Matches phrases from `redundancies.txt` and highlights in yellow.
+* **How it works**: Highlights in yellow based on redundancy phrases defined under the **Mode Lists** tab in Settings (or via the `redundancies.txt` file).
 * **Best-Use Guidelines**:
   * Remove redundant words to tighten your sentences.
   * Instead of: *"completely empty"*, write: *"empty"*.
@@ -136,7 +136,7 @@ Editorial features thirteen distinct analysis modes. To minimize lag, highlight 
   * **Ignore Word**: Ignores the spelling for the current session.
 * **Best-Use Guidelines**:
   * Keep spelling active to catch typos during writing. The dictionary supports smart apostrophe contractions.
-  * Character names added to the **POV Settings** are automatically ignored by the spelling checker globally.
+  * Character names added to the POV Names list (customizable directly in Settings under the **Mode Lists** tab) are automatically ignored by the spelling checker globally.
 
 ### Word Confusion Detection
 The Spelling Checker also detects commonly confused word pairs that are correctly spelled but misused. Flagged confusions show a suggested correction and explanation on right-click, with an **Ignore** option to dismiss for the session.

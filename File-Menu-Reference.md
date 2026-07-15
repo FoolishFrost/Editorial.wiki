@@ -25,7 +25,7 @@ The **File** menu handles core document operations, custom formatting compilers,
 ## Settings
 * **What it does**: Opens the Settings dialog to configure spelling checker options, editor mode settings, and POV configurations.
 * **Shortcut**: None
-* **Best Use**: Customize deep preferences (like custom spelling words, Echo Radar sensitivity ranges, Pacing limits, dialogue ignoring settings, and POV names/settings) with persistent saving.
+* **Best Use**: Customize preferences (like custom spelling words, Echo Radar sensitivity ranges, Pacing limits, dialogue ignoring settings, and custom lists under the **Mode Lists** tab) with persistent saving.
 
 ---
 

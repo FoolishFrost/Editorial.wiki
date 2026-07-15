@@ -2,6 +2,17 @@
 
 Historical release notes for Editorial desktop builds.
 
+## Notes For 1.5.0
+* **Unified Mode Lists Management**: Replaced the separate **POV Settings** and **Mode Ignores** tabs in the Settings panel with a consolidated, fully-featured **Mode Lists** tab.
+  * Allows managing and editing: `POV Names`, `Filter Words`, `Cliches`, `Redundancies`, and `Emotion Catcher` in a single window with a drop-down selector.
+  * Includes list validation, item adding/removing, and a confirmation-guarded **Reset to Defaults** button.
+  * Consolidates POV Pronoun filter configuration under the **Mode Settings** tab.
+* **Spell Checker & Contraction Improvements**: Redesigned spelling tokenization and validation for contractions:
+  * Contraction spelling errors (e.g. `did'nt`) highlight the entire contraction word instead of splitting them.
+  * Suffix `'t` is strictly restricted to whitelisted negation stems (e.g., `didn't`, `wasn't`), so typos like `done't` are caught.
+  * Valid possessive suffixes (like `'s`) on names or standard words are properly whitelisted.
+* **Context Menu Refinements for Word Confusions**: Suggestion options containing multiple choices (such as `lie / lay (past of lie)`) are split into separate context menu items, with notes/parentheticals automatically stripped from the final replacement text.
+
 ## Notes For 1.4.8
 * **Word Confusion Detection**: The Spelling Checker now detects commonly confused word pairs that are correctly spelled but wrongly used. Detected pairs: *their/there/they're*, *its/it's*, *your/you're*, *then/than*, *loose/lose*, and *passed/past*. Detection uses fast regex rules for unambiguous patterns and spaCy part-of-speech analysis for context-sensitive cases. Right-clicking a flagged confusion shows the suggested correction and an option to ignore it for the session.
 
