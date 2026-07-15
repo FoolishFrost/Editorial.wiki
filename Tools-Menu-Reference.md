@@ -1,6 +1,6 @@
 # Tools Menu Reference (Analysis Modes)
 
-Editorial features twelve distinct analysis modes. To minimize lag, highlight passes do not run on every keystroke; if you edit text, a refresh notice will appear, and you can update highlights by clicking the **Refresh** button on the toolbar.
+Editorial features thirteen distinct analysis modes. To minimize lag, highlight passes do not run on every keystroke; if you edit text, a refresh notice will appear, and you can update highlights by clicking the **Refresh** button on the toolbar.
 
 ---
 
@@ -128,15 +128,28 @@ Editorial features twelve distinct analysis modes. To minimize lag, highlight pa
 ---
 
 ## 12. Spell Checking
-* **What it does**: Highlights misspelled words in real-time.
-* **How it works**: Highlights errors with red squiggles. Right-clicking a word opens a menu with:
-  * Up to five suggestions.
+* **What it does**: Highlights misspelled words in real-time, and detects commonly confused word pairs.
+* **How it works**: Highlights spelling errors with red squiggles. Right-clicking a flagged word opens a menu with:
+  * Up to five spelling suggestions.
   * **Add to Dictionary**: Saves the word to `custom_dictionary.json` permanently.
   * **Add to POV Names**: Adds the word to the POV character names list, allowing it to be ignored by spell checking and analyzed under the Filter Words mode contextually.
   * **Ignore Word**: Ignores the spelling for the current session.
 * **Best-Use Guidelines**:
   * Keep spelling active to catch typos during writing. The dictionary supports smart apostrophe contractions.
   * Character names added to the **POV Settings** are automatically ignored by the spelling checker globally.
+
+### Word Confusion Detection
+The Spelling Checker also detects commonly confused word pairs that are correctly spelled but misused. Flagged confusions show a suggested correction and explanation on right-click, with an **Ignore** option to dismiss for the session.
+
+Detection uses two layers: fast regex rules for unambiguous patterns, and spaCy part-of-speech analysis for context-sensitive cases.
+
+**Detected pairs:**
+* **their / there / they're** — Flags *their* used where existential *there* is needed (e.g. *"their was a noise"*), *there* used as a possessive before a noun (e.g. *"there coats"*), and *they're* before a possessive noun.
+* **its / it's** — Flags *its* before a verb or auxiliary (e.g. *"its raining"*), and *it's* before possessive nouns (e.g. *"it's tail"*).
+* **your / you're** — Flags *your* immediately before a verb (e.g. *"your going"*).
+* **then / than** — Flags *then* after a comparative adjective or adverb (e.g. *"better then"* → *"better than"*).
+* **loose / lose** — Flags *loose* used as a verb (e.g. *"don't loose it"* → *"don't lose it"*).
+* **passed / past** — Flags *passed* after a motion verb used as direction (e.g. *"walked passed me"* → *"walked past me"*).
 
 ---
 

@@ -2,6 +2,15 @@
 
 Historical release notes for Editorial desktop builds.
 
+## Notes For 1.4.8
+* **Word Confusion Detection**: The Spelling Checker now detects commonly confused word pairs that are correctly spelled but wrongly used. Detected pairs: *their/there/they're*, *its/it's*, *your/you're*, *then/than*, *loose/lose*, and *passed/past*. Detection uses fast regex rules for unambiguous patterns and spaCy part-of-speech analysis for context-sensitive cases. Right-clicking a flagged confusion shows the suggested correction and an option to ignore it for the session.
+
+## Notes For 1.4.5
+* **Participle Adjective Check Refinement (`its_participle`)**: Refined the regex pattern for catchable `its` typos preceding `-ing` participles. The pattern now checks context so that it does not flag possessive adjectives modifying nouns (such as *"its growling maw"*, *"its glowing eyes"*, or *"its shining armor"*). It selectively flags `its` only when followed by a participle ending a clause/sentence, or when followed by prepositions, pronouns, or common verbal adverbs.
+
+## Notes For 1.4.4
+* **Multi-Colored Spellcheck Heatmap**: Enhanced the spelling checker mode density band rendering. The sidebar heatmap now paints segmented rows containing both **Red** blocks (for misspelled words) and **Blue** blocks (for word confusions), matching the horizontal proportions of each issue type in that section of the text.
+
 ## Notes For 1.3.16
 * **POV Settings Consolidation**: Combined the POV pronoun filter and character names list under a single unified "POV Settings" tab.
 * **POV Names List Redesign**: Changed the character names input from a comma-separated string to an interactive Listbox design with scrollbar and Add/Remove buttons.
