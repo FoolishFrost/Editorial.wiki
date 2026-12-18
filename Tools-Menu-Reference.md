@@ -1,6 +1,6 @@
 # Tools Menu Reference (Analysis Modes)
 
-Editorial features thirteen distinct analysis modes. To minimize lag, highlight passes do not run on every keystroke; if you edit text, a refresh notice will appear, and you can update highlights by clicking the **Refresh** button on the toolbar.
+Editorial features fourteen analysis tools (13 exclusive modes grouped by editing stage, plus the companion N-gram Scan drawer). To minimize lag, highlight passes do not run on every keystroke; if you edit text, a refresh notice will appear, and you can press **`F5`** or click **Refresh** on the toolbar. Use **`◀` / `▶`** (`F3` / `Shift+F3`) to step directly from hit to hit in any active mode.
 
 ---
 
@@ -59,7 +59,7 @@ Editorial features thirteen distinct analysis modes. To minimize lag, highlight 
 
 ## 6. Proximity Echo Radar
 * **What it does**: Flags identical words repeated too close to each other.
-* **How it works**: Evaluates a moving word window controlled by the **sensitivity slider** in the toolbar (range 1-100, default 80). Highlights echo repetitions in blue.
+* **How it works**: Evaluates a moving word window controlled by the **sensitivity slider** in the toolbar (range 1-100, default 20), with lightweight stem grouping (`sword`/`swords`, `door`/`doors`) and an **Ignore POV Names** toggle (enabled by default). Highlights echo repetitions in blue.
 * **Best-Use Guidelines**:
   * Repeating the same word within a few sentences (e.g., *door*, *keys*, *door*, *handle*) breaks reader immersion.
   * Vary your vocabulary or restructure the sentences to remove the excess references.
@@ -139,17 +139,12 @@ Editorial features thirteen distinct analysis modes. To minimize lag, highlight 
   * Character names added to the POV Names list (customizable directly in Settings under the **Mode Lists** tab) are automatically ignored by the spelling checker globally.
 
 ### Word Confusion Detection
-The Spelling Checker also detects commonly confused word pairs that are correctly spelled but misused. Flagged confusions show a suggested correction and explanation on right-click, with an **Ignore** option to dismiss for the session.
+The Spelling Checker also detects commonly confused words, homophones, and misused idioms (68 curated rules + bidirectional spaCy POS checks, supporting both straight and curly apostrophes). Flagged confusions are underlined in blue and show case-aware suggestions, an explanation, an edit-resilient **Ignore this check** option, and **Ignore all of this rule (session)** on right-click.
 
-Detection uses two layers: fast regex rules for unambiguous patterns, and spaCy part-of-speech analysis for context-sensitive cases.
-
-**Detected pairs:**
-* **their / there / they're** — Flags *their* used where existential *there* is needed (e.g. *"their was a noise"*), *there* used as a possessive before a noun (e.g. *"there coats"*), and *they're* before a possessive noun.
-* **its / it's** — Flags *its* before a verb or auxiliary (e.g. *"its raining"*), and *it's* before possessive nouns (e.g. *"it's tail"*).
-* **your / you're** — Flags *your* immediately before a verb (e.g. *"your going"*).
-* **then / than** — Flags *then* after a comparative adjective or adverb (e.g. *"better then"* → *"better than"*).
-* **loose / lose** — Flags *loose* used as a verb (e.g. *"don't loose it"* → *"don't lose it"*).
-* **passed / past** — Flags *passed* after a motion verb used as direction (e.g. *"walked passed me"* → *"walked past me"*).
+**Detected categories:**
+* **Contractions & Possessives** — Bidirectional checks for *their / there / they're*, *its / it's*, *your / you're*, and *whose / who's*.
+* **Grammar & Usage Pairs** — *to / too*, *then / than*, *loose / lose*, *passed / past*, *breath / breathe*, *affect / effect*, *lay / lie*, *lead / led*, *less / fewer*, *farther / further*, *bring / take*, *imply / infer*, and *advice / advise*.
+* **Fiction Homophones & Idioms** — *aloud / allowed*, *altar / alter*, *aisle / isle*, *allusion / illusion*, *bare / bear*, *brake / break*, *coarse / course*, *compliment / complement*, *defuse / diffuse*, *desert / dessert*, *discreet / discrete*, *dual / duel*, *elicit / illicit*, *flair / flare*, *hoard / horde*, *mantel / mantle*, *peak / peek / pique*, *phase / faze*, *plain / plane*, *pore / pour*, *principal / principle*, *reign / rein*, *role / roll*, *sight / site*, *stationary / stationery*, *waist / waste*, *wary / weary*, *weather / whether*, *wreak / wreck*, plus idioms like *could/would/should of*, *free reign*, *baited breath*, *tow the line*, and *nip it in the butt*.
 
 ---
 
@@ -160,6 +155,17 @@ Detection uses two layers: fast regex rules for unambiguous patterns, and spaCy 
   * Clicking gutter lines instantly scrolls to that page position.
   * Highlights render progressively in the background, updating a percentage status on the status bar, preventing GUI freeze on large novels.
   * Clicking `(none)` or switching to another analysis mode clears the selections.
+
+## 14. Consistency Checker
+* **What it does**: Flags places where your manuscript contradicts itself on spelling, hyphenation/compounds, or mid-sentence capitalization — without prescribing a single "right" style.
+* **How it works**:
+  * **Spelling Variants**: Checks 98 curated US/UK and accepted doublet pairs (196 forms, e.g. *gray/grey*, *toward/towards*, *armor/armour*, *burned/burnt*, *dialogue/dialog*).
+  * **Automatic Hyphenation & Compounds**: Compares every hyphenated compound in your draft against closed and open forms (e.g. *door-way/doorway*, *dark-haired/dark haired*, *star-ship/starship*), including custom fantasy and sci-fi terms.
+  * **Mid-Sentence Capitalization (optional)**: Detects mid-sentence Title Case vs. lowercase splits (e.g. *Courtyard* vs. *courtyard*) while ignoring sentence and dialogue openings. Toggle via **Check Capitalization** in the toolbar.
+* **Right-Click Actions**:
+  * **Change to majority form** (single occurrence) or **Standardize all** (all minority occurrences in one undoable step).
+  * **Highlight & heatmap all** occurrences of a specific pair (green majority vs. amber minority + dual-color left density bar + scoped `F3` navigation). Click **Clear Focus** to return to all conflicts.
+  * **Ignore conflict (session)** to dismiss intentional differences.
 
 ---
 See also: [[Home]], [[File Menu Reference]], [[Edit Menu Reference]], [[Punctuation Menu Reference]]

@@ -2,6 +2,14 @@
 
 Historical release notes for Editorial desktop builds.
 
+## Notes For 1.7.1
+* **New Consistency Checker Mode**: Flags internal manuscript contradictions across **98 curated spelling-variant pairs (196 forms)** (`gray/grey`, `toward/towards`, `armor/armour`), **automatic hyphenation/compound variants** (`door-way/doorway`, `star-ship/starship`), and **optional mid-sentence capitalization** (toggled via the **Check Capitalization** checkbox). Right-click any conflict to fix one, standardize all in one undoable step, or highlight & heatmap all occurrences of that pair in green (majority) vs. amber (minority).
+* **Major Word Confusion Overhaul**: Expanded to **68 fiction-focused rules** plus bidirectional spaCy POS checks, curly-apostrophe support, case/tense preservation, edit-resilient ignores, session-level rule ignores, status bar counts, and RTF/Tagged Text export parity.
+* **Hit Navigation (`F3` / `Shift+F3`) & `F5` Refresh**: Added `◀` / `▶` toolbar buttons to step through hits in any active mode or selected N-gram phrase, bound `F5` to Refresh, and grouped modes by editing stage (**Line Edit** → **Rhythm & Repetition** → **Copyedit**).
+* **Right-Click Quick Fixes**: Added one-click right-click fixes for Punctuation, Dialogue Tags, Redundancies, and Consistency Checker.
+* **Echo Radar, Dialogue Tags, Filter Words & Smart Quotes Upgrades**: Defaulted Echo Range to 20 words, added **Ignore POV Names** toggle and stem grouping (`sword`/`swords`), fixed the Echo Radar 98% stall, added adverbial and inverted dialogue tag checks, added infinitive filter frames (`began to notice`), fixed multi-paragraph Smart Quotes and plural possessives, and aligned all left density bars to wrapped display lines.
+* **N-gram & Performance Fixes**: Fixed N-gram phrases stopping after switching modes, added a stale-rescan indicator in the N-gram panel, and optimized all spaCy and regex passes for 100k+ word novels.
+
 ## Notes For 1.5.0
 * **Unified Mode Lists Management**: Replaced the separate **POV Settings** and **Mode Ignores** tabs in the Settings panel with a consolidated, fully-featured **Mode Lists** tab.
   * Allows managing and editing: `POV Names`, `Filter Words`, `Cliches`, `Redundancies`, and `Emotion Catcher` in a single window with a drop-down selector.
