@@ -2,7 +2,7 @@
 
 ## No highlights appear
 - Make sure an analysis mode is selected instead of Editor Off.
-- If you recently edited the document, click Update to refresh the active mode.
+- If you recently edited the document, press `F5` or click **Refresh** to update the active mode.
 - Confirm the current mode is relevant to the text you are testing.
 
 ## Export options are unavailable
@@ -52,4 +52,4 @@
 - If you are testing an older local build, replace it with the newest release build.
 - If the issue persists, compare the app version in About Editorial with the latest GitHub release.
 
-See also: [[Home]], [[Installation and Upgrading]], and [[Feature Reference]].
+See also: [[Home]], [[Installation and Upgrading]], and [[Tools Menu Reference]].

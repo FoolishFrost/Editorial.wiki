@@ -46,9 +46,9 @@ Each mode can be selected from the toolbar or the Tools menu. Only one mode is a
 ## Typical Workflow
 1. Open or paste your draft.
 2. Pick an analysis mode from the toolbar or Tools menu, or click N-gram Scan.
-3. Review highlights and left-gutter markers.
-4. Edit the text.
-5. Click Update or refresh when the mode indicates the analysis needs to be refreshed.
+3. Review highlights, step through hits with `◀`/`▶` (`F3`/`Shift+F3`), and use the aligned left-gutter density map.
+4. Edit the text (or right-click for Quick Fixes).
+5. Press `F5` or click **Refresh** when the mode indicates changes are pending.
 6. Export the current pass if you need to share or archive the result.
 
 ## Export Behavior

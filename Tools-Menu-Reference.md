@@ -154,7 +154,9 @@ The Spelling Checker also detects commonly confused words, homophones, and misus
 * **Best-Use Guidelines**:
   * Clicking gutter lines instantly scrolls to that page position.
   * Highlights render progressively in the background, updating a percentage status on the status bar, preventing GUI freeze on large novels.
-  * Clicking `(none)` or switching to another analysis mode clears the selections.
+  * Opening the N-gram panel does not interrupt your active Editorial Mode. Clicking a phrase closes the active mode and highlights all occurrences (with `F3` / `Shift+F3` navigation); switching to an Editorial Mode clears the phrase selection while keeping the panel ready for future clicks. After edits, the header flags `(stale — rescan)` until you run N-gram Scan again.
+
+---
 
 ## 14. Consistency Checker
 * **What it does**: Flags places where your manuscript contradicts itself on spelling, hyphenation/compounds, or mid-sentence capitalization — without prescribing a single "right" style.
