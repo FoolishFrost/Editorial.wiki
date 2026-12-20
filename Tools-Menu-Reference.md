@@ -155,6 +155,7 @@ The Spelling Checker also detects commonly confused words, homophones, and misus
   * Clicking gutter lines instantly scrolls to that page position.
   * Highlights render progressively in the background, updating a percentage status on the status bar, preventing GUI freeze on large novels.
   * Opening the N-gram panel does not interrupt your active Editorial Mode. Clicking a phrase closes the active mode and highlights all occurrences (with `F3` / `Shift+F3` navigation); switching to an Editorial Mode clears the phrase selection while keeping the panel ready for future clicks. After edits, the header flags `(stale — rescan)` until you run N-gram Scan again.
+  * **Right-click any row** in N-gram Scan to inspect the actual surface phrases matched in your draft (e.g. `shook head` → `shook his head`, `shook her head` with counts) and add one or all variants directly to **Crutch Words**.
 
 ---
 
@@ -164,6 +165,7 @@ The Spelling Checker also detects commonly confused words, homophones, and misus
   * **Spelling Variants**: Checks 98 curated US/UK and accepted doublet pairs (196 forms, e.g. *gray/grey*, *toward/towards*, *armor/armour*, *burned/burnt*, *dialogue/dialog*).
   * **Automatic Hyphenation & Compounds**: Compares every hyphenated compound in your draft against closed and open forms (e.g. *door-way/doorway*, *dark-haired/dark haired*, *star-ship/starship*), including custom fantasy and sci-fi terms.
   * **Mid-Sentence Capitalization (optional)**: Detects mid-sentence Title Case vs. lowercase splits (e.g. *Courtyard* vs. *courtyard*) while ignoring sentence and dialogue openings. Toggle via **Check Capitalization** in the toolbar.
+  * **Near-Miss Proper-Noun Typos (optional)**: Catches 1-edit-distance character and place name typos (e.g. *Kaelin* vs. *Kaelen*, *Aldermire* vs. *Aldermere*) using both non-dictionary proper nouns and your **POV Names** list (requiring ≥3× majority dominance so distinct similar character names are never false-flagged). Toggle via **Check Near-Miss Names** in the toolbar or Settings.
 * **Right-Click Actions**:
   * **Change to majority form** (single occurrence) or **Standardize all** (all minority occurrences in one undoable step).
   * **Highlight & heatmap all** occurrences of a specific pair (green majority vs. amber minority + dual-color left density bar + scoped `F3` navigation). Click **Clear Focus** to return to all conflicts.
@@ -182,6 +184,19 @@ The Spelling Checker also detects commonly confused words, homophones, and misus
   * **Sticky Glue Words** list (`glue_words.txt`) — customizable in **File → Settings → Mode Lists**.
 * **Right-Click & Navigation**:
   * Right-click any highlighted sentence to inspect its exact glue percentage and word ratio (e.g., `Sticky Sentence: 68% glue (13 of 19 words)`).
+  * Step through hits with `F3` / `Shift+F3` and re-scan with `F5`.
+
+---
+
+## 16. Crutch Words
+* **What it does**: Tracks your personal watchlist of habitual gestures, filler verbs, and pet phrases (`crutch_words.txt`, 28 curated fiction starter tics such as *nodded*, *shrugged*, *sighed*, *began to*, *a moment later*), highlighting hits in lavender with left-gutter density bars.
+* **Customizing Your Watchlist**:
+  * **Right-click any selected word or phrase** (1–5 words) anywhere in the editor to add it to **Crutch Words**, **POV Names**, **Custom Dictionary**, or other mode lists (**Filter Words**, **Emotion Catcher**, **Sticky Glue Words**, **Cliches**, **Redundancies**).
+  * **Right-click any row in N-gram Scan** to promote its real surface variants directly into **Crutch Words**.
+  * **Right-click any highlighted crutch word** to remove it from your watchlist or ignore it for the session.
+  * Manage the full list (or reset to defaults) in **File → Settings → Mode Lists → Crutch Words**.
+* **Toolbar & Navigation**:
+  * **Ignore Dialogue** (checked by default) skips crutch words inside quotation marks.
   * Step through hits with `F3` / `Shift+F3` and re-scan with `F5`.
 
 ---

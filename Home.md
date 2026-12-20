@@ -3,9 +3,9 @@
 Editorial is a fiction-focused desktop editor for drafting, revision, and fast style-analysis passes.
 
 ## Current Release
-- Latest release page: https://github.com/FoolishFrost/Editorial/releases/tag/v1.8.4
-- Installer download: https://github.com/FoolishFrost/Editorial/releases/download/v1.8.4/Editorial-Setup-1.8.4.exe
-- Portable download: https://github.com/FoolishFrost/Editorial/releases/download/v1.8.4/Editorial-1.8.4-portable.zip
+- Latest release page: https://github.com/FoolishFrost/Editorial/releases/tag/v1.9.3
+- Installer download: https://github.com/FoolishFrost/Editorial/releases/download/v1.9.3/Editorial-Setup-1.9.3.exe
+- Portable download: https://github.com/FoolishFrost/Editorial/releases/download/v1.9.3/Editorial-1.9.3-portable.zip
 - Release notes: [[Release Notes]]
 - Source repository: https://github.com/FoolishFrost/Editorial
 
@@ -38,9 +38,10 @@ Editorial keeps the writing experience focused on fiction work while letting you
 - [Passive Voice](Tools-Menu-Reference#10-passive-voice)
 - [Sentence Architecture](Tools-Menu-Reference#11-sentence-architecture)
 - [Spell Checking](Tools-Menu-Reference#12-spell-checking) (with inline suggestions, custom user dictionary, and 68-rule + POS Word Confusion Detection)
-- [Consistency Checker](Tools-Menu-Reference#14-consistency-checker) (detects internal spelling, hyphenation/compound, and optional capitalization conflicts, with dual-color pair focusing)
+- [Consistency Checker](Tools-Menu-Reference#14-consistency-checker) (detects internal spelling, hyphenation/compound, optional capitalization, and optional near-miss proper-noun typos, with dual-color pair focusing)
 - [Sticky Sentences](Tools-Menu-Reference#15-sticky-sentences) (flags wordy sentences overloaded with structural glue words, with configurable threshold, min-word length, dialogue filter, and editable glue word list)
-- [N-gram Scan](Tools-Menu-Reference#13-n-gram-scan) (phrase repetition frequencies and occurrence heatmap navigation)
+- [Crutch Words](Tools-Menu-Reference#16-crutch-words) (tracks your personal watchlist of habitual gestures and filler phrases, with right-click Add/Remove from editor selections and N-gram Scan)
+- [N-gram Scan](Tools-Menu-Reference#13-n-gram-scan) (phrase repetition frequencies, occurrence heatmap navigation, and right-click promotion of surface variants to Crutch Words)
 
 Each mode can be selected from the toolbar or the Tools menu. Only one mode is active at a time.
 
@@ -85,7 +86,7 @@ Each mode can be selected from the toolbar or the Tools menu. Only one mode is a
 ### Tools
 - Editor Off
 - Filter Words / Emotion Catcher / Passive Voice / Weak Modifiers
-- Rhythm & Pacing / Sentence Architecture / Proximity Echo Radar / Sticky Sentences / Cliches / Redundancies
+- Rhythm & Pacing / Sentence Architecture / Sticky Sentences / Crutch Words / Proximity Echo Radar / Cliches / Redundancies
 - Dialogue Tags / Punctuation / Spelling Checker / Consistency Checker
 - Refresh (`F5`)
 - Character / POV Names...
@@ -97,4 +98,4 @@ Each mode can be selected from the toolbar or the Tools menu. Only one mode is a
 - About Editorial
 
 ## Version
-Current manual version: **1.8.4**.
+Current manual version: **1.9.3**.

@@ -2,6 +2,15 @@
 
 Historical release notes for Editorial desktop builds.
 
+## Notes For 1.9.3
+* **New Crutch Words Mode ("Pet Tics")**: Tracks your personal watchlist of habitual gestures and filler phrases (`crutch_words.txt`, 28 curated fiction starter tics) in lavender with density bar, `F3`/`Shift+F3` navigation, **Ignore Dialogue** toggle, and **Mode Lists → Crutch Words** editing.
+* **Fuzzy Proper-Noun Consistency (Near-Miss Names)**: Added optional **Check Near-Miss Names** pass inside **Consistency Checker** (toolbar + Settings) that catches 1-edit-distance character/place typos (`Kaelin` vs `Kaelen`, `Aldermire` vs `Aldermere`) using both non-dictionary proper nouns and your **POV Names** list (with ≥3× dominance & dictionary guards).
+* **Ignore Dialogue Toggle for Clichés & Redundancies**: Added **Ignore Dialogue** checkboxes to both toolbars, **Settings → Mode Settings**, **Reset to Defaults**, and per-manuscript `.editorial.json` sidecars.
+* **Right-Click List Promotion**:
+  * Right-click any row in **N-gram Scan** to inspect real matched surface variants (e.g. `shook head` → `shook his head`, `shook her head`) and add one or all variants directly to **Crutch Words**.
+  * Right-click any selected word or phrase (1–5 words) in the editor to add it directly to **POV Names**, **Custom Dictionary**, **Crutch Words**, or other mode lists.
+* **Dialogue Tags Action-Beat Guard**: Stopped flagging genuine action sentences after terminal punctuation (`"I knew the victim as Lillith..." He continued to talk...`) while preserving all real dialogue tag checks.
+
 ## Notes For 1.8.4
 * **New Sticky Sentences Mode (Glue Word Ratio)**: Flags wordy sentences overloaded with structural glue words (default 55%+ amber, 65%+ red, minimum 12 words), with toolbar and Settings controls for **Glue Limit (40–75%)**, **Min Words (6–25)**, **Ignore Dialogue**, right-click glue breakdown, and a customizable **Sticky Glue Words** list (`glue_words.txt`).
 * **Per-Manuscript Project Settings (`.editorial.json`)**: Automatically saves and loads book-specific POV names, POV choice, ignored consistency groups, and mode thresholds in a sidecar file alongside each manuscript so separate books never cross-contaminate.

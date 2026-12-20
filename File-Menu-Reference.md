@@ -29,7 +29,7 @@ The **File** menu handles core document operations, custom formatting compilers,
 ## Settings
 * **What it does**: Opens the Settings dialog to configure spelling checker options, editor mode settings, and customizable word lists.
 * **Shortcut**: None
-* **Best Use**: Customize preferences across three tabs (**Spelling Checker**, **Mode Settings** — including Echo Radar, Rhythm & Pacing, Sticky Sentences, Consistency Checker, Sentence Architecture, and Filter Words POV — and **Mode Lists** — including `POV Names`, `Filter Words`, `Cliches`, `Redundancies`, `Emotion Catcher`, and `Sticky Glue Words`), or click **Reset to Defaults** to restore default mode settings.
+* **Best Use**: Customize preferences across three tabs (**Spelling Checker**, **Mode Settings** — including Echo Radar, Rhythm & Pacing, Sticky Sentences, Consistency Checker, Sentence Architecture, Filter Words POV, and Dialogue Ignore toggles — and **Mode Lists** — including `POV Names`, `Filter Words`, `Cliches`, `Redundancies`, `Emotion Catcher`, `Sticky Glue Words`, and `Crutch Words`), or click **Reset to Defaults** to restore default mode settings.
 
 ---
 
