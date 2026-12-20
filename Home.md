@@ -3,9 +3,9 @@
 Editorial is a fiction-focused desktop editor for drafting, revision, and fast style-analysis passes.
 
 ## Current Release
-- Latest release page: https://github.com/FoolishFrost/Editorial/releases/tag/v1.7.1
-- Installer download: https://github.com/FoolishFrost/Editorial/releases/download/v1.7.1/Editorial-Setup-1.7.1.exe
-- Portable download: https://github.com/FoolishFrost/Editorial/releases/download/v1.7.1/Editorial-1.7.1-portable.zip
+- Latest release page: https://github.com/FoolishFrost/Editorial/releases/tag/v1.8.4
+- Installer download: https://github.com/FoolishFrost/Editorial/releases/download/v1.8.4/Editorial-Setup-1.8.4.exe
+- Portable download: https://github.com/FoolishFrost/Editorial/releases/download/v1.8.4/Editorial-1.8.4-portable.zip
 - Release notes: [[Release Notes]]
 - Source repository: https://github.com/FoolishFrost/Editorial
 
@@ -39,6 +39,7 @@ Editorial keeps the writing experience focused on fiction work while letting you
 - [Sentence Architecture](Tools-Menu-Reference#11-sentence-architecture)
 - [Spell Checking](Tools-Menu-Reference#12-spell-checking) (with inline suggestions, custom user dictionary, and 68-rule + POS Word Confusion Detection)
 - [Consistency Checker](Tools-Menu-Reference#14-consistency-checker) (detects internal spelling, hyphenation/compound, and optional capitalization conflicts, with dual-color pair focusing)
+- [Sticky Sentences](Tools-Menu-Reference#15-sticky-sentences) (flags wordy sentences overloaded with structural glue words, with configurable threshold, min-word length, dialogue filter, and editable glue word list)
 - [N-gram Scan](Tools-Menu-Reference#13-n-gram-scan) (phrase repetition frequencies and occurrence heatmap navigation)
 
 Each mode can be selected from the toolbar or the Tools menu. Only one mode is active at a time.
@@ -84,7 +85,7 @@ Each mode can be selected from the toolbar or the Tools menu. Only one mode is a
 ### Tools
 - Editor Off
 - Filter Words / Emotion Catcher / Passive Voice / Weak Modifiers
-- Rhythm & Pacing / Sentence Architecture / Proximity Echo Radar / Cliches / Redundancies
+- Rhythm & Pacing / Sentence Architecture / Proximity Echo Radar / Sticky Sentences / Cliches / Redundancies
 - Dialogue Tags / Punctuation / Spelling Checker / Consistency Checker
 - Refresh (`F5`)
 - Character / POV Names...
@@ -96,4 +97,4 @@ Each mode can be selected from the toolbar or the Tools menu. Only one mode is a
 - About Editorial
 
 ## Version
-Current manual version: **1.7.1**.
+Current manual version: **1.8.4**.

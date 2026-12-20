@@ -170,4 +170,19 @@ The Spelling Checker also detects commonly confused words, homophones, and misus
   * **Ignore conflict (session)** to dismiss intentional differences.
 
 ---
+
+## 15. Sticky Sentences
+* **What it does**: Identifies wordy, sluggish sentences overloaded with structural "glue" words (articles, core prepositions, pronouns, conjunctions, and weak auxiliaries) so you can tighten prose into sharper lines.
+* **How it works**:
+  * **Amber (Sticky)**: Sentences at or above your **Glue ≥** threshold (default `55%`).
+  * **Red (Very Sticky)**: Sentences `10%` or more above your threshold (default `65%+`).
+  * **Minimum Length**: Skips short sentences under **Min Words** (default `12` words) so crisp punches stay clean.
+* **Toolbar & Settings Controls**:
+  * **Glue ≥ Slider (`40%–75%`)**, **Min Words (`6–25`)**, and **Ignore Dialogue** (default On) — editable both on the toolbar and in **File → Settings → Mode Settings**.
+  * **Sticky Glue Words** list (`glue_words.txt`) — customizable in **File → Settings → Mode Lists**.
+* **Right-Click & Navigation**:
+  * Right-click any highlighted sentence to inspect its exact glue percentage and word ratio (e.g., `Sticky Sentence: 68% glue (13 of 19 words)`).
+  * Step through hits with `F3` / `Shift+F3` and re-scan with `F5`.
+
+---
 See also: [[Home]], [[File Menu Reference]], [[Edit Menu Reference]], [[Punctuation Menu Reference]]

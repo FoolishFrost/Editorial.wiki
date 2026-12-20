@@ -2,6 +2,18 @@
 
 Historical release notes for Editorial desktop builds.
 
+## Notes For 1.8.4
+* **New Sticky Sentences Mode (Glue Word Ratio)**: Flags wordy sentences overloaded with structural glue words (default 55%+ amber, 65%+ red, minimum 12 words), with toolbar and Settings controls for **Glue Limit (40–75%)**, **Min Words (6–25)**, **Ignore Dialogue**, right-click glue breakdown, and a customizable **Sticky Glue Words** list (`glue_words.txt`).
+* **Per-Manuscript Project Settings (`.editorial.json`)**: Automatically saves and loads book-specific POV names, POV choice, ignored consistency groups, and mode thresholds in a sidecar file alongside each manuscript so separate books never cross-contaminate.
+* **Silent Auto-Save & Crash Recovery**: Writes local atomic recovery snapshots every 60 seconds while editing, saves files atomically, and prompts to restore unsaved drafts after unexpected shutdowns.
+* **Full Settings Controls & Reset to Defaults**: Exposed all mode thresholds and toggles in **File → Settings → Mode Settings**, added **Sticky Glue Words** to **Mode Lists**, and added a confirmation-guarded **Reset to Defaults** button.
+* **Full-Novel Mode Calibration**:
+  * **Sentence Architecture**: Requires 3+ *consecutive* same-archetype sentences within 100 words for stack alerts, cutting false-positive stack noise by more than half.
+  * **Cliches**: Expanded `cliches.txt` from 46 to 92 entries with real fiction prose clichés (`eyes widened`, `took a deep breath`, `clenched his jaw`, `dead silence`, `gritting his teeth`, etc.).
+  * **Word Confusion**: Fixed false positives on `it's hard to...`, `forced to slow...`, and `A look passed between...`.
+  * **Echo Radar**: Excluded common contractions (`didn't`, `don't`, `can't`, `won't`, etc.) and invisible tags (`said`, `asked`).
+  * **Passive Voice**: Filtered pure stative adjectives (`was dressed`, `was gone`, `was done`, `'s stuck`) when no passive `by ...` agent is present.
+
 ## Notes For 1.7.1
 * **New Consistency Checker Mode**: Flags internal manuscript contradictions across **98 curated spelling-variant pairs (196 forms)** (`gray/grey`, `toward/towards`, `armor/armour`), **automatic hyphenation/compound variants** (`door-way/doorway`, `star-ship/starship`), and **optional mid-sentence capitalization** (toggled via the **Check Capitalization** checkbox). Right-click any conflict to fix one, standardize all in one undoable step, or highlight & heatmap all occurrences of that pair in green (majority) vs. amber (minority).
 * **Major Word Confusion Overhaul**: Expanded to **68 fiction-focused rules** plus bidirectional spaCy POS checks, curly-apostrophe support, case/tense preservation, edit-resilient ignores, session-level rule ignores, status bar counts, and RTF/Tagged Text export parity.
