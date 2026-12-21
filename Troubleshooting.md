@@ -5,16 +5,6 @@
 - If you recently edited the document, press `F5` or click **Refresh** to update the active mode.
 - Confirm the current mode is relevant to the text you are testing.
 
-## Export options are unavailable
-- Export is disabled when Editor Off is active.
-- Tagged Text is disabled for Rhythm and Pacing by design.
-- Switch to another analysis mode if you need plain text tagging output.
-
-## Rhythm and Pacing export looks different
-- Rhythm and Pacing is a heatmap-style sentence-length view.
-- Use Highlighted RTF if you want to preserve the visual signal.
-- Tagged Text is intentionally unavailable for this mode.
-
 ## Installer issues
 - Use the portable ZIP as a fallback if the installer is blocked in your environment.
 - Download the latest build from the GitHub release page.

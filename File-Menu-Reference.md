@@ -1,6 +1,6 @@
 # File Menu Reference
 
-The **File** menu handles core document operations, custom formatting compilers, and document outputs.
+The **File** menu handles core document operations, auto-save recovery, and application settings.
 
 ## New
 * **What it does**: Creates a blank document.
@@ -30,24 +30,6 @@ The **File** menu handles core document operations, custom formatting compilers,
 * **What it does**: Opens the Settings dialog to configure spelling checker options, editor mode settings, and customizable word lists.
 * **Shortcut**: None
 * **Best Use**: Customize preferences across three tabs (**Spelling Checker**, **Mode Settings** — including Echo Radar, Rhythm & Pacing, Sticky Sentences, Consistency Checker, Sentence Architecture, Filter Words POV, and Dialogue Ignore toggles — and **Mode Lists** — including `POV Names`, `Filter Words`, `Cliches`, `Redundancies`, `Emotion Catcher`, `Sticky Glue Words`, and `Crutch Words`), or click **Reset to Defaults** to restore default mode settings.
-
----
-
-## Export Actions
-Editorial provides specialized compilers to export your manuscript with the active analysis highlights preserved or with textual markers inserted.
-
-> [!NOTE]
-> Export actions are disabled when the editor is set to **Editor Off** mode.
-
-### Export -> Highlighted RTF
-* **What it does**: Generates a Rich Text Format (`.rtf`) file of the draft, styling text highlights with the exact color scheme of the active mode.
-* **Compatibility**: RTF files can be opened directly in Microsoft Word, Scrivener, or LibreOffice, preserving the color highlight blocks for offline editing or sharing.
-* **Best Use**: Export an RTF of your **Rhythm & Pacing** or **Sentence Architecture** passes to review sentence-level cadence or repetition traps on a tablet or e-reader.
-
-### Export -> Tagged Text
-* **What it does**: Generates a plain text file with custom bracketed markdown-style tags around highlighted issues (e.g. `[DTAG:said angrily]` or `[CLICHE:cold as ice]`).
-* **Availability**: Disabled for **Rhythm and Pacing** and **Sentence Architecture** modes, as graphical heatmaps do not map well to inline brackets.
-* **Best Use**: Use Tagged Text to feed highlighting results into other script tools, custom revision sheets, or plain-text compilers.
 
 ---
 See also: [[Home]], [[Tools Menu Reference]]

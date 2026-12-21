@@ -167,7 +167,7 @@ The Spelling Checker also detects commonly confused words, homophones, and misus
   * **Mid-Sentence Capitalization (optional)**: Detects mid-sentence Title Case vs. lowercase splits (e.g. *Courtyard* vs. *courtyard*) while ignoring sentence and dialogue openings. Toggle via **Check Capitalization** in the toolbar.
   * **Near-Miss Proper-Noun Typos (optional)**: Catches 1-edit-distance character and place name typos (e.g. *Kaelin* vs. *Kaelen*, *Aldermire* vs. *Aldermere*) using both non-dictionary proper nouns and your **POV Names** list (requiring ≥3× majority dominance so distinct similar character names are never false-flagged). Toggle via **Check Near-Miss Names** in the toolbar or Settings.
 * **Right-Click Actions**:
-  * **Change to majority form** (single occurrence) or **Standardize all** (all minority occurrences in one undoable step).
+  * **Change to alternative form** (single occurrence) or **Standardize all** in **either direction** (`A → B` or `B → A`) in one undoable step.
   * **Highlight & heatmap all** occurrences of a specific pair (green majority vs. amber minority + dual-color left density bar + scoped `F3` navigation). Click **Clear Focus** to return to all conflicts.
   * **Ignore conflict (session)** to dismiss intentional differences.
 

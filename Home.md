@@ -3,9 +3,9 @@
 Editorial is a fiction-focused desktop editor for drafting, revision, and fast style-analysis passes.
 
 ## Current Release
-- Latest release page: https://github.com/FoolishFrost/Editorial/releases/tag/v1.9.3
-- Installer download: https://github.com/FoolishFrost/Editorial/releases/download/v1.9.3/Editorial-Setup-1.9.3.exe
-- Portable download: https://github.com/FoolishFrost/Editorial/releases/download/v1.9.3/Editorial-1.9.3-portable.zip
+- Latest release page: https://github.com/FoolishFrost/Editorial/releases/tag/v1.9.10
+- Installer download: https://github.com/FoolishFrost/Editorial/releases/download/v1.9.10/Editorial-Setup-1.9.10.exe
+- Portable download: https://github.com/FoolishFrost/Editorial/releases/download/v1.9.10/Editorial-1.9.10-portable.zip
 - Release notes: [[Release Notes]]
 - Source repository: https://github.com/FoolishFrost/Editorial
 
@@ -51,13 +51,6 @@ Each mode can be selected from the toolbar or the Tools menu. Only one mode is a
 3. Review highlights, step through hits with `◀`/`▶` (`F3`/`Shift+F3`), and use the aligned left-gutter density map.
 4. Edit the text (or right-click for Quick Fixes).
 5. Press `F5` or click **Refresh** when the mode indicates changes are pending.
-6. Export the current pass if you need to share or archive the result.
-
-## Export Behavior
-- Highlighted RTF exports the current active mode with color formatting.
-- Tagged Text exports bracketed markers for modes where plain text output is meaningful.
-- Export is disabled when Editor Off is selected.
-- Rhythm and Pacing and Sentence Architecture support Highlighted RTF export, but Tagged Text is intentionally disabled because plain text tags do not translate well to their graphical representations.
 
 ## Menus At A Glance
 ### File
@@ -65,8 +58,8 @@ Each mode can be selected from the toolbar or the Tools menu. Only one mode is a
 - Open
 - Save
 - Save As
-- Export -> Highlighted RTF
-- Export -> Tagged Text
+- Settings
+- Exit
 
 ### Edit
 - Undo / Redo
@@ -98,4 +91,4 @@ Each mode can be selected from the toolbar or the Tools menu. Only one mode is a
 - About Editorial
 
 ## Version
-Current manual version: **1.9.3**.
+Current manual version: **1.9.10**.

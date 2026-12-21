@@ -2,6 +2,16 @@
 
 Historical release notes for Editorial desktop builds.
 
+## Notes For 1.9.10
+* **Much Smoother Performance & Zero-Freeze Scrolling**: Eliminated multi-second UI freezes during startup, mode switching, Spellcheck, and spaCy analysis passes (batch size `8` with cooperative GIL yields, background `dictionary.json` load, and removal of `O(N²)` Tk index walks).
+* **Unified 15-Mode Lifecycle & Progressive Heatmaps**: Routed all 15 analysis modes through one shared wrapper (`_run_wrapped_mode_scan`) so every mode paints its UI immediately, locks editing/toolbar controls while scanning & tagging, unlocks right when highlights finish, and renders its left-gutter heatmap progressively top-to-bottom.
+* **Instant Spellcheck Dictionary & POV Additions**: Adding a word to your custom dictionary, POV Names, or Ignore list removes highlights and updates the heatmap instantly without re-running Spellcheck.
+* **Unified `Ignore Dialogue` Toggle**: Placed one consistent `Ignore Dialogue` toolbar checkbox across all 10 applicable modes (with Sentence Architecture defaulting to `On` and skipping chapter headings / scene breaks).
+* **Two-Way Consistency Standardization & POV Name Fuzzy Matching**: Right-clicking any Consistency conflict now offers standardization in **both directions** (`A → B` or `B → A`), and POV-anchored fuzzy name matching catches near-miss typos even when the variant appears in the standard dictionary (e.g., `Nina` vs. POV name `Nita`).
+* **Live Tag Spans for Right-Click Fixes**: Fixed off-by-N replacement drift in Word Confusion and Consistency Checker after earlier document edits.
+* **Echo Range & Find/Replace Polish**: Added a dampened drag slider + `1–100` spinbox for Echo Range, aligned Find & Replace input boxes, added `*` dirty window title indicator, and moved editable mode lists to `%APPDATA%\Foolish Designs\Editorial\lists\`.
+* **Removed Legacy Exports**: Removed `File → Export` (Highlighted RTF & Tagged Text) ahead of native `.docx` and `.rtf` document support.
+
 ## Notes For 1.9.3
 * **New Crutch Words Mode ("Pet Tics")**: Tracks your personal watchlist of habitual gestures and filler phrases (`crutch_words.txt`, 28 curated fiction starter tics) in lavender with density bar, `F3`/`Shift+F3` navigation, **Ignore Dialogue** toggle, and **Mode Lists → Crutch Words** editing.
 * **Fuzzy Proper-Noun Consistency (Near-Miss Names)**: Added optional **Check Near-Miss Names** pass inside **Consistency Checker** (toolbar + Settings) that catches 1-edit-distance character/place typos (`Kaelin` vs `Kaelen`, `Aldermire` vs `Aldermere`) using both non-dictionary proper nouns and your **POV Names** list (with ≥3× dominance & dictionary guards).
