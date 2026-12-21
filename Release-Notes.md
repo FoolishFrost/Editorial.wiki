@@ -2,6 +2,12 @@
 
 Historical release notes for Editorial desktop builds.
 
+## Notes For 2.0.1
+* **Prevent Data Loss on Cancelled or Failed Save on Exit (#19):** Cancelling **Save As** on an untitled document—or encountering a locked/unwritable file error—now keeps Editorial open and preserves your autosave recovery snapshot.
+* **Preserve `.docx` Hyperlinks & Tracked Insertions (`<w:ins>`) (#20):** Runs inside `<w:hyperlink>` and `<w:ins>` now load visibly into the editor (never hidden/deleted), and hyperlinked spans are re-wrapped cleanly in `<w:hyperlink r:id="..."/>` on save.
+* **Preserve Page Breaks, Small Caps, Superscript/Subscript & Fix Duplicate Comments (#21):** Explicit page/column breaks, `smallCaps`, `caps`, and `superscript`/`subscript` survive paragraph edits in strict OOXML order, and orphaned `<w:comment>` entries in `comments.xml` are pruned so comments never duplicate.
+* **Accurate Backup Documentation (#22):** Updated README, offline Help, and Wiki to accurately document rolling backups (up to 10 copies, created before first overwrite each session) in `%APPDATA%\Foolish Designs\Editorial\backups`.
+
 ## Notes For 2.0.0
 * **Native Word (`.docx`) Load, Edit & Lossless Round-Trip Save**: Open, revise, and save Microsoft Word and Scrivener-exported `.docx` manuscripts directly in Editorial. Unmodified paragraphs retain 100% of their original XML byte-for-byte (preserving page setup, headers, footers, footnotes, tables, and section breaks), with automatic `.bak` safety backups on every save.
 * **Simple View vs. Formatted View (`View → Formatted View`)**: Switch between distraction-free flat text (with all underlying formatting preserved) and rich formatting controls—font family, font size, **Bold** (`Ctrl+B`), *Italic* (`Ctrl+I`), Underline (`Ctrl+U`), Strikethrough, Text Color, 5 Highlight colors, Paragraph Alignment, Headings (`H1`–`H3`), and inline **Notes / Word Comments**.
