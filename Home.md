@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/FoolishFrost/Editorial/main/assets/editorial_icon.png" alt="Editorial" width="72" />
+
 # Editorial User Manual
 
 Editorial is a fiction-focused desktop editor for drafting, revision, and fast style-analysis passes.
