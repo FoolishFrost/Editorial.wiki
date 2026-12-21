@@ -1,6 +1,6 @@
 # Tools Menu Reference (Analysis Modes)
 
-Editorial features fourteen analysis tools (13 exclusive modes grouped by editing stage, plus the companion N-gram Scan drawer). To minimize lag, highlight passes do not run on every keystroke; if you edit text, a refresh notice will appear, and you can press **`F5`** or click **Refresh** on the toolbar. Use **`◀` / `▶`** (`F3` / `Shift+F3`) to step directly from hit to hit in any active mode.
+Editorial features sixteen analysis tools (15 exclusive modes grouped by editing stage, plus the companion N-gram Scan drawer). To minimize lag, highlight passes do not run on every keystroke; if you edit text, a refresh notice will appear, and you can press **`F5`** or click **Refresh** on the toolbar. Use **`◀` / `▶`** (`F3` / `Shift+F3`) to step directly from hit to hit in any active mode.
 
 ---
 

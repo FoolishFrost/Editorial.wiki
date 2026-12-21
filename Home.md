@@ -16,6 +16,7 @@ Editorial is a fiction-focused desktop editor for drafting, revision, and fast s
 - [[Troubleshooting]]
 
 ## User Manual Reference
+- [[Formatting and Word Documents]]
 - [[File Menu Reference]]
 - [[Edit Menu Reference]]
 - [[View Menu Reference]]
@@ -24,24 +25,24 @@ Editorial is a fiction-focused desktop editor for drafting, revision, and fast s
 - [[Help Menu Reference]]
 
 ## What Editorial Does
-Editorial keeps the writing experience focused on fiction work—with native **Word (`.docx`) round-trip support**, **Simple View & Formatted View**, **rich copy/paste**, and **format-aware Undo/Redo**—while letting you run 15 targeted analysis modes against the current draft. The current release includes:
+Editorial keeps the writing experience focused on fiction work—with native **Word (`.docx`) round-trip support**, **Simple View & Formatted View**, **rich copy/paste**, and **format-aware Undo/Redo**—while letting you run 15 targeted analysis modes (plus N-gram Scan) against the current draft:
 
-- [Filter Words](Tools-Menu-Reference#1-filter-words)
-- [Weak Modifiers](Tools-Menu-Reference#2-weak-modifiers)
-- [Punctuation](Tools-Menu-Reference#3-punctuation)
-- [Dialogue Tags](Tools-Menu-Reference#4-dialogue-tags)
-- [Emotion Catcher](Tools-Menu-Reference#5-emotion-catcher)
-- [Proximity Echo Radar](Tools-Menu-Reference#6-proximity-echo-radar)
-- [Rhythm and Pacing](Tools-Menu-Reference#7-rhythm-and-pacing)
-- [Cliches](Tools-Menu-Reference#8-cliches)
-- [Redundancies](Tools-Menu-Reference#9-redundancies)
-- [Passive Voice](Tools-Menu-Reference#10-passive-voice)
-- [Sentence Architecture](Tools-Menu-Reference#11-sentence-architecture)
-- [Spell Checking](Tools-Menu-Reference#12-spell-checking) (with inline suggestions, custom user dictionary, and 68-rule + POS Word Confusion Detection)
-- [Consistency Checker](Tools-Menu-Reference#14-consistency-checker) (detects internal spelling, hyphenation/compound, optional capitalization, and optional near-miss proper-noun typos, with dual-color pair focusing)
-- [Sticky Sentences](Tools-Menu-Reference#15-sticky-sentences) (flags wordy sentences overloaded with structural glue words, with configurable threshold, min-word length, dialogue filter, and editable glue word list)
-- [Crutch Words](Tools-Menu-Reference#16-crutch-words) (tracks your personal watchlist of habitual gestures and filler phrases, with right-click Add/Remove from editor selections and N-gram Scan)
-- [N-gram Scan](Tools-Menu-Reference#13-n-gram-scan) (phrase repetition frequencies, occurrence heatmap navigation, and right-click promotion of surface variants to Crutch Words)
+- [Filter Words](Tools-Menu-Reference#1-filter-words) — catches sensory perception verbs (*saw, heard, felt, noticed*) that create distance between reader and character, with POV-aware highlighting.
+- [Weak Modifiers](Tools-Menu-Reference#2-weak-modifiers) — highlights weak qualifiers (*very, really, slightly, suddenly*) and `-ly` adverbs so you can tighten prose with stronger verbs.
+- [Punctuation](Tools-Menu-Reference#3-punctuation) — flags unbalanced or unclosed quotes, double hyphens (`--`), spaced dashes, irregular ellipses, and loud punctuation (`!!`, `?!`), with right-click Quick Fixes.
+- [Dialogue Tags](Tools-Menu-Reference#4-dialogue-tags) — spots adverbial speech tags (*said angrily*), comma-spliced action beats (*"No," she smiled*), inverted tags, and dialogue capitalization slips.
+- [Emotion Catcher](Tools-Menu-Reference#5-emotion-catcher) — highlights abstract "told" emotion words (*angry, terrified, sad*) to spotlight show-don't-tell opportunities.
+- [Proximity Echo Radar](Tools-Menu-Reference#6-proximity-echo-radar) — flags accidental word and stem repetitions (*door/doors, sword/swords*) within an adjustable 1–100 word window, with POV-name and dialogue filters.
+- [Rhythm and Pacing](Tools-Menu-Reference#7-rhythm-and-pacing) — paints a sentence-length color heatmap (cool blue short sentences to warm red long sentences) to expose monotonous pacing blocks.
+- [Cliches](Tools-Menu-Reference#8-cliches) — matches 92 curated fiction clichés and stock idioms (*eyes widened, dead silence, clenched his jaw*) using lemma-aware detection.
+- [Redundancies](Tools-Menu-Reference#9-redundancies) — highlights doubled wording (*completely empty, final outcome, past history*) with one-click right-click replacements.
+- [Passive Voice](Tools-Menu-Reference#10-passive-voice) — flags passive verb constructions (*was thrown, had been stolen*) while filtering out stative adjectives (*was dressed, was gone*).
+- [Sentence Architecture](Tools-Menu-Reference#11-sentence-architecture) — classifies narrative sentence openers across 6 grammatical archetypes and flags 3+ consecutive stacked runs to eliminate repetitive sentence shapes.
+- [Spell Checking](Tools-Menu-Reference#12-spell-checking) — checks spelling with instant custom-dictionary/POV additions plus 68+ contextual Word Confusion rules (*their/there/they're, its/it's, breath/breathe*).
+- [N-gram Scan](Tools-Menu-Reference#13-n-gram-scan) — companion drawer ranking your most repeated single words, 2-word pairs, and 3-word triples with gutter ticks and right-click promotion to Crutch Words.
+- [Consistency Checker](Tools-Menu-Reference#14-consistency-checker) — detects internal spelling (*gray/grey*), hyphenation (*door-way/doorway*), optional capitalization, and near-miss proper-noun typos (*Kaelen/Kaelin*, *Nita/Nina*) with two-way standardization.
+- [Sticky Sentences](Tools-Menu-Reference#15-sticky-sentences) — flags wordy sentences overloaded with structural "glue" words, with configurable glue percentage, min-word threshold, and right-click breakdowns.
+- [Crutch Words](Tools-Menu-Reference#16-crutch-words) — tracks your personal watchlist of habitual gestures and pet phrases (*nodded, shrugged, sighed, began to*), editable from any right-click selection or N-gram Scan.
 
 Each mode can be selected from the toolbar or the Tools menu. Only one mode is active at a time.
 

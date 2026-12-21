@@ -1,6 +1,7 @@
 ### [[Home]]
 
 ### User Manual Reference
+- [[Formatting and Word Documents]]
 - [[File Menu Reference]]
 - [[Edit Menu Reference]]
 - [[View Menu Reference]]
