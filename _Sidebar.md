@@ -4,6 +4,7 @@
 - [[Formatting and Word Documents]]
 - [[File Menu Reference]]
 - [[Edit Menu Reference]]
+- [[Format Menu Reference]]
 - [[View Menu Reference]]
 - [[Punctuation Menu Reference]]
 - [[Tools Menu Reference]]

@@ -19,6 +19,7 @@ Editorial is a fiction-focused desktop editor for drafting, revision, and fast s
 - [[Formatting and Word Documents]]
 - [[File Menu Reference]]
 - [[Edit Menu Reference]]
+- [[Format Menu Reference]]
 - [[View Menu Reference]]
 - [[Punctuation Menu Reference]]
 - [[Tools Menu Reference]]
@@ -57,7 +58,7 @@ Each mode can be selected from the toolbar or the Tools menu. Only one mode is a
 ### File
 - New
 - Open (`.docx`, `.txt`, `.md`)
-- Recent Files
+- Open Recent
 - Save / Save As
 - Settings
 - Exit
@@ -69,10 +70,18 @@ Each mode can be selected from the toolbar or the Tools menu. Only one mode is a
 - Select All
 - Find / Replace
 
+### Format (visible in Formatted View)
+- Bold (`Ctrl+B`) / Italic (`Ctrl+I`) / Underline (`Ctrl+U`) / Strikethrough
+- Align Left / Align Center / Align Right
+- Highlight Color (Yellow, Cyan, Green, Pink, Gray, Clear)
+- Text Color (Default, Red, Blue, Green, Purple, Orange, Gray)
+- Add / Edit Note (`Ctrl+Alt+M`) / Remove Note
+
 ### View
-- Formatted View (Simple View vs. Formatted View + Formatting Toolbar)
 - Line Numbers
 - Indent First Line
+- Formatted View (Simple View vs. Formatted View + Format Menu & Toolbar)
+- Show Document Highlights
 - Zoom In / Zoom Out (proportional in Formatted View)
 
 ### Punctuation

@@ -12,7 +12,7 @@ The **File** menu handles core document operations, auto-save recovery, and appl
 * **Shortcut**: `Ctrl+O`
 * **Best Use**: Opens your drafting projects, including Microsoft Word and Scrivener-exported `.docx` manuscripts. If a newer auto-saved recovery snapshot exists for that file, Editorial prompts to restore it. If a `<manuscript>.editorial.json` sidecar file exists alongside the manuscript, book-specific POV names and mode settings are loaded automatically.
 
-## Recent Files
+## Open Recent
 * **What it does**: Lists your most recently opened manuscripts for one-click reopening.
 * **Best Use**: Jump straight back into active manuscripts without browsing folders.
 
