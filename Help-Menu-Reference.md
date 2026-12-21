@@ -24,7 +24,7 @@ The **Help** menu provides links to documentation, update checkers, and branding
 
 ## About Editorial
 * **What it does**: Opens a modal showing:
-  * Application version (e.g., `1.9.10`)
+  * Application version (e.g., `2.0.0`)
   * Developer metadata (Foolish Designs, John Bowden, support email)
   * Local Git commit hash and tag information if running from a git repository clone.
 
