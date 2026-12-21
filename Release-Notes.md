@@ -2,6 +2,15 @@
 
 Historical release notes for Editorial desktop builds.
 
+## Notes For 2.0.0
+* **Native Word (`.docx`) Load, Edit & Lossless Round-Trip Save**: Open, revise, and save Microsoft Word and Scrivener-exported `.docx` manuscripts directly in Editorial. Unmodified paragraphs retain 100% of their original XML byte-for-byte (preserving page setup, headers, footers, footnotes, tables, and section breaks), with automatic `.bak` safety backups on every save.
+* **Simple View vs. Formatted View (`View → Formatted View`)**: Switch between distraction-free flat text (with all underlying formatting preserved) and rich formatting controls—font family, font size, **Bold** (`Ctrl+B`), *Italic* (`Ctrl+I`), Underline (`Ctrl+U`), Strikethrough, Text Color, 5 Highlight colors, Paragraph Alignment, Headings (`H1`–`H3`), and inline **Notes / Word Comments**.
+* **Native Rich Copy & Paste (`CF_HTML`)**: Copy and paste formatted prose seamlessly between Editorial, Word, Scrivener, Google Docs, and browsers (handling 170k+ word novels in under half a second), plus **Edit → Paste Plain Text (`Ctrl+Shift+V`)**.
+* **Full Format-Aware Undo & Redo**: Text edits, rich pastes, formatting changes, and notes all share one unified Undo/Redo timeline (`Ctrl+Z` / `Ctrl+Y`).
+* **Proportional Zoom in Formatted View**: `Ctrl+=` / `Ctrl+-` and `Ctrl+MouseWheel` scale explicit `.docx` font sizes proportionally on screen without changing saved point sizes.
+* **Recent Files Menu (`File → Recent Files`)**: Reopen recent manuscripts in one click.
+* **Save As & Dialog Polish**: Clean extension switching in **Save As**, centered Note dialogs over the active Editorial window, and `O(log L)` batched rich-tagging performance.
+
 ## Notes For 1.9.10
 * **Much Smoother Performance & Zero-Freeze Scrolling**: Eliminated multi-second UI freezes during startup, mode switching, Spellcheck, and spaCy analysis passes (batch size `8` with cooperative GIL yields, background `dictionary.json` load, and removal of `O(N²)` Tk index walks).
 * **Unified 15-Mode Lifecycle & Progressive Heatmaps**: Routed all 15 analysis modes through one shared wrapper (`_run_wrapped_mode_scan`) so every mode paints its UI immediately, locks editing/toolbar controls while scanning & tagging, unlocks right when highlights finish, and renders its left-gutter heatmap progressively top-to-bottom.

@@ -2,7 +2,7 @@
 
 This page provides a detailed guide on how to build and package Editorial from source on **Windows**, **macOS**, and **Linux** into standalone, runnable executables.
 
-Editorial is built using **Python 3**, **Tkinter** for the user interface, **spaCy** for NLP/text analysis, and **pyspellchecker** for spelling features. It uses **PyInstaller** to compile the codebase into native binaries.
+Editorial is built using **Python 3**, **Tkinter** for the user interface, **spaCy** for NLP/text analysis, **pyspellchecker** for spelling features, and **python-docx** for native Word (`.docx`) support. It uses **PyInstaller** to compile the codebase into native binaries.
 
 > [!NOTE]
 > PyInstaller packages the application into a binary specific to the platform on which you run it. It does **not** support cross-compilation (e.g., you cannot build a macOS executable from Windows or vice versa). You must run the compilation steps on the target operating system.
@@ -30,7 +30,7 @@ This method compiles the binary, updates installer configurations, and bundles i
 1. Open PowerShell in the project directory.
 2. Run the packaging script with your target version:
    ```powershell
-   .\scripts\package.ps1 -Version 1.3.11
+   .\scripts\package.ps1 -Version 2.0.0
    ```
 3. Locate the output files in the `release/` folder:
    - `Editorial-Setup-X.Y.Z.exe` (Windows Installer)

@@ -6,13 +6,14 @@ The **Edit** menu covers history actions, clipboard operations, search utilities
 * **Actions**:
   * Undo: `Ctrl+Z`
   * Redo: `Ctrl+Y`
-* **Best Use**: Editorial features an unlimited undo history. Making bulk changes (like "Clean Whitespace") creates a single undo checkpoint, allowing you to instantly revert updates.
+* **Best Use**: Editorial features an unlimited, **format-aware** undo/redo history. Text edits, rich pastes, formatting changes (font, size, bold, italic, underline, strikethrough, color, highlight, alignment, headings), note edits, and bulk actions (like "Clean Whitespace") are all tracked on one unified undo timeline.
 
-## Cut / Copy / Paste / Select All
+## Cut / Copy / Paste / Paste Plain Text / Select All
 * **Standard Shortcuts**:
   * Cut: `Ctrl+X`
   * Copy: `Ctrl+C`
-  * Paste: `Ctrl+V`
+  * Paste: `Ctrl+V` (preserves rich `CF_HTML` formatting in **Formatted View** when copying between Editorial, Word, Scrivener, Google Docs, and browsers; plain text in **Simple View**)
+  * Paste Plain Text: `Ctrl+Shift+V` (pastes unformatted text even in Formatted View)
   * Select All: `Ctrl+A`
 
 ---

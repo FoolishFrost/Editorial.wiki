@@ -3,9 +3,9 @@
 Editorial is a fiction-focused desktop editor for drafting, revision, and fast style-analysis passes.
 
 ## Current Release
-- Latest release page: https://github.com/FoolishFrost/Editorial/releases/tag/v1.9.10
-- Installer download: https://github.com/FoolishFrost/Editorial/releases/download/v1.9.10/Editorial-Setup-1.9.10.exe
-- Portable download: https://github.com/FoolishFrost/Editorial/releases/download/v1.9.10/Editorial-1.9.10-portable.zip
+- Latest release page: https://github.com/FoolishFrost/Editorial/releases/tag/v2.0.0
+- Installer download: https://github.com/FoolishFrost/Editorial/releases/download/v2.0.0/Editorial-Setup-2.0.0.exe
+- Portable download: https://github.com/FoolishFrost/Editorial/releases/download/v2.0.0/Editorial-2.0.0-portable.zip
 - Release notes: [[Release Notes]]
 - Source repository: https://github.com/FoolishFrost/Editorial
 
@@ -24,7 +24,7 @@ Editorial is a fiction-focused desktop editor for drafting, revision, and fast s
 - [[Help Menu Reference]]
 
 ## What Editorial Does
-Editorial keeps the writing experience focused on fiction work while letting you run targeted analysis modes against the current draft. The current release includes:
+Editorial keeps the writing experience focused on fiction work—with native **Word (`.docx`) round-trip support**, **Simple View & Formatted View**, **rich copy/paste**, and **format-aware Undo/Redo**—while letting you run 15 targeted analysis modes against the current draft. The current release includes:
 
 - [Filter Words](Tools-Menu-Reference#1-filter-words)
 - [Weak Modifiers](Tools-Menu-Reference#2-weak-modifiers)
@@ -55,21 +55,24 @@ Each mode can be selected from the toolbar or the Tools menu. Only one mode is a
 ## Menus At A Glance
 ### File
 - New
-- Open
-- Save
-- Save As
+- Open (`.docx`, `.txt`, `.md`)
+- Recent Files
+- Save / Save As
 - Settings
 - Exit
 
 ### Edit
-- Undo / Redo
-- Cut / Copy / Paste / Select All
+- Undo / Redo (text + formatting + notes)
+- Cut / Copy / Paste (Rich `CF_HTML` in Formatted View)
+- Paste Plain Text (`Ctrl+Shift+V`)
+- Select All
 - Find / Replace
 
 ### View
+- Formatted View (Simple View vs. Formatted View + Formatting Toolbar)
 - Line Numbers
 - Indent First Line
-- Zoom In / Zoom Out
+- Zoom In / Zoom Out (proportional in Formatted View)
 
 ### Punctuation
 - Convert to Smart Quotes / Straight Quotes
@@ -91,4 +94,4 @@ Each mode can be selected from the toolbar or the Tools menu. Only one mode is a
 - About Editorial
 
 ## Version
-Current manual version: **1.9.10**.
+Current manual version: **2.0.0**.

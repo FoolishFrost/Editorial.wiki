@@ -8,19 +8,24 @@ The **File** menu handles core document operations, auto-save recovery, and appl
 * **Best Use**: Clears the editor session. If you have unsaved changes, the app will prompt you to save your draft before discarding.
 
 ## Open
-* **What it does**: Loads a plain text (`.txt`) or Markdown (`.md`) file from your disk.
+* **What it does**: Loads a Word document (`.docx`), plain text file (`.txt`), or Markdown file (`.md`) from your disk.
 * **Shortcut**: `Ctrl+O`
-* **Best Use**: Opens your drafting projects. If a newer auto-saved recovery snapshot exists for that file, Editorial prompts to restore it. If a `<manuscript>.editorial.json` sidecar file exists alongside the manuscript, book-specific POV names and mode settings are loaded automatically.
+* **Best Use**: Opens your drafting projects, including Microsoft Word and Scrivener-exported `.docx` manuscripts. If a newer auto-saved recovery snapshot exists for that file, Editorial prompts to restore it. If a `<manuscript>.editorial.json` sidecar file exists alongside the manuscript, book-specific POV names and mode settings are loaded automatically.
+
+## Recent Files
+* **What it does**: Lists your most recently opened manuscripts for one-click reopening.
+* **Best Use**: Jump straight back into active manuscripts without browsing folders.
 
 ## Save
 * **What it does**: Atomically saves the current content back to its disk path, clears its crash-recovery snapshot, and updates its `<manuscript>.editorial.json` sidecar settings.
+* **Lossless `.docx` Round-Trip**: When saving a `.docx` file, Editorial automatically creates a `.bak` backup and patches only modified paragraphs in place—leaving untouched paragraphs, page setup, headers, footers, footnotes, tables, and section breaks 100% intact.
 * **Shortcut**: `Ctrl+S`
 * **Best Use**: Frequent saving is recommended. An asterisk `*` in the window title indicates unsaved changes.
 
 ## Save As
-* **What it does**: Saves the current draft to a new file location and path.
+* **What it does**: Saves the current draft to a new file location, path, or format (`.docx`, `.txt`, or `.md`).
 * **Shortcut**: `Ctrl+Shift+S`
-* **Best Use**: Useful for creating versioned draft checkpoints (e.g., `Draft_Ch1_v2.txt`).
+* **Best Use**: Useful for creating versioned draft checkpoints (e.g., `Draft_Ch1_v2.docx`).
 
 ## Silent Auto-Save & Crash Recovery
 * **What it does**: Every 60 seconds, if you have unsaved edits, Editorial writes an atomic local recovery snapshot to its AppData `autosave` folder.
