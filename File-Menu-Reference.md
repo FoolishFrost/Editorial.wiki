@@ -18,7 +18,7 @@ The **File** menu handles core document operations, auto-save recovery, and appl
 
 ## Save
 * **What it does**: Atomically saves the current content back to its disk path, clears its crash-recovery snapshot, and updates its `<manuscript>.editorial.json` sidecar settings.
-* **Lossless `.docx` Round-Trip**: When saving a `.docx` file, Editorial automatically creates a `.bak` backup and patches only modified paragraphs in place—leaving untouched paragraphs, page setup, headers, footers, footnotes, tables, and section breaks 100% intact.
+* **Lossless `.docx` Round-Trip**: When saving a `.docx` file, Editorial saves a rolling timestamped `.bak` backup (up to 10 copies) in `%APPDATA%\Foolish Designs\Editorial\backups` before the first overwrite each session, and patches only modified paragraphs in place—leaving untouched paragraphs, page setup, headers, footers, footnotes, tables, and section breaks 100% intact.
 * **Shortcut**: `Ctrl+S`
 * **Best Use**: Frequent saving is recommended. An asterisk `*` in the window title indicates unsaved changes.
 

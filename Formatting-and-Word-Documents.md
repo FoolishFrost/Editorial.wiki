@@ -30,7 +30,7 @@ Toggle **View → Formatted View** at any time:
 When you open an existing `.docx` file (including Scrivener-compiled novels) and save it back:
 
 * **Untouched paragraphs stay 100% byte-for-byte identical** in the underlying XML—preserving page size (e.g., 6×9 trade paperback), margins, headers, footers, page numbers, footnotes, tables, and section breaks.
-* **Automatic `.bak` backups**: Before overwriting an existing `.docx`, Editorial writes a `.bak` backup alongside the original file.
+* **Automatic rolling backups**: Before the first overwrite of an existing `.docx` each session, Editorial saves a timestamped `.bak` copy (retaining up to 10 rolling backups per file) in `%APPDATA%\Foolish Designs\Editorial\backups`.
 * **Full Format-Aware Undo / Redo**: Every text edit, rich paste, font/size/color/highlight/alignment/heading change, and note edit is tracked on one unified `Ctrl+Z` / `Ctrl+Y` timeline.
 
 ---
