@@ -2,6 +2,13 @@
 
 Historical release notes for Editorial desktop builds.
 
+## Notes For 2.0.2
+* **Preserve `.docx` Tracked Deletions (`<w:del>`) (#31):** Editing a paragraph containing tracked deletions now preserves `<w:del>` elements at their character offset instead of stripping them on save.
+* **Smooth Window Resizing & Even N-gram Layout (#18):** Lower-right corner grip drags now use Windows's native `HTBOTTOMRIGHT` resize loop, mid-drag redraw storms are removed, and the **N-gram Scan** drawer divides vertical space evenly across a 3-row uniform grid so **Top Word Triples** never clips off the bottom.
+* **Find/Replace Regex Timeout Guard (#27):** Regex Find and Replace now uses a `2.0s` timeout to prevent UI freezes on catastrophic-backtracking patterns.
+* **Analyzer Improvements (#23):** Added British single-quoted dialogue support to `Ignore Dialogue`, added the `its_over` Word Confusion rule, and propagated POV subjects across conjoined verbs in **Filter Words**.
+* **Input Size Caps, Checksums & License (#24, #25, #26):** Added `.docx` decompression (`1 GB`) and `CF_HTML` clipboard (`64 MB`) size guards, published `SHA256SUMS.txt` alongside release binaries, and added the Proprietary / All Rights Reserved `LICENSE` file.
+
 ## Notes For 2.0.1
 * **Prevent Data Loss on Cancelled or Failed Save on Exit (#19):** Cancelling **Save As** on an untitled document—or encountering a locked/unwritable file error—now keeps Editorial open and preserves your autosave recovery snapshot.
 * **Preserve `.docx` Hyperlinks & Tracked Insertions (`<w:ins>`) (#20):** Runs inside `<w:hyperlink>` and `<w:ins>` now load visibly into the editor (never hidden/deleted), and hyperlinked spans are re-wrapped cleanly in `<w:hyperlink r:id="..."/>` on save.
