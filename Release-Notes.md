@@ -2,6 +2,14 @@
 
 Historical release notes for Editorial desktop builds.
 
+## Notes For 2.1.3
+* **Native Scrivener 3 (`.scriv`) Project Support:** Open Scrivener 3 projects directly (`File → Open Scrivener Project (.scriv)…`) with a resizable **Binder** tree, seamless **Scrivenings** multi-scene editing with protected divider bars, optional **Show all project folders (Research/Notes)** toggle, native **Inspector Comments** (`content.comments`), dirty-only atomic saves (`Files/search.indexes` sync + rolling backups), hard `Files/user.lock` protection, and pre-save external cloud-sync conflict detection.
+* **Animated Async Loading Overlay & Scene Cache:** Opening big `.scriv` novels or clicking root folders like **Manuscript** runs asynchronously with a live animated spinner, progress bar, and scene counter while locking controls against conflicting clicks; unchanged scenes are cached by `(mtime, size)` so returning to **Manuscript** is fast.
+* **Native RTF (`.rtf`) Support & Structural Token Preservation:** Preserves RTF tables, inline images, native lists, soft breaks (`\line`), bare-domain hyperlinks, PostScript font names, pastel highlights, Inspector Footnotes, and unknown `{\*\...}` groups verbatim via protected tokens across edits, saves, and crash recovery.
+* **Instant Bulk Punctuation Tools:** Re-engineered **Clean Whitespace**, **Smart/Straight Quotes**, and **Standardize Ellipses** to surgical minimal-span edits with instant single-step Undo/Redo (dropping a 239-scene, 833k-char manuscript from `180+ s` to `0.079 s`).
+* **5 Built-In Themes, Manuscript Outline & Diagnostic Reports:** Added `View → Theme` (System, Dark, Light, Sepia, High Contrast), `View → Manuscript Outline` (`Ctrl+Shift+O`), `Tools → Live Paragraph Analysis (Auto)`, and `Tools → Diagnostic Summary Report…` (HTML/Markdown).
+* **37+ Stability & Bug Fixes (`#48`–`#84`):** Resolved worker-thread spaCy GC/Tk deadlocks, `.docx`/`.rtf`/`.scriv` fidelity issues, rich crash recovery, regex replace edge cases, and refreshed all offline Help & Wiki docs with screenshots.
+
 ## Notes For 2.0.2
 * **Preserve `.docx` Tracked Deletions (`<w:del>`) (#31):** Editing a paragraph containing tracked deletions now preserves `<w:del>` elements at their character offset instead of stripping them on save.
 * **Smooth Window Resizing & Even N-gram Layout (#18):** Lower-right corner grip drags now use Windows's native `HTBOTTOMRIGHT` resize loop, mid-drag redraw storms are removed, and the **N-gram Scan** drawer divides vertical space evenly across a 3-row uniform grid so **Top Word Triples** never clips off the bottom.

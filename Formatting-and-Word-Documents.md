@@ -1,6 +1,24 @@
-# Formatting & Word (`.docx`) Guide
+# Formatting, Word (`.docx`), RTF & Scrivener 3 Guide
 
-Editorial 2.0 supports native Word (`.docx`) loading, rich formatting, lossless round-trip saving, and rich clipboard copy/paste—while still letting you switch to distraction-free flat text whenever you want.
+Editorial 2.1 supports native **Scrivener 3 (`.scriv`)** projects, Word (`.docx`), and Rich Text (`.rtf`) loading, rich formatting, lossless round-trip saving, and rich clipboard copy/paste—while still letting you switch to distraction-free flat text whenever you want.
+
+![Editorial Scrivener 3 Binder and Formatted View](https://raw.githubusercontent.com/FoolishFrost/Editorial/main/help/img/scrivener_binder.jpg)
+
+---
+
+## Scrivener 3 (`.scriv`) Projects & Binder
+
+Use **File → Open Scrivener Project (`.scriv`)…** to open any Scrivener 3 project directly:
+
+* **Binder Tree & Scrivenings Mode**: Click any individual scene to edit it alone, or click a folder or the root **Manuscript** node to load all nested scenes seamlessly in one continuous editor separated by protected scene divider bars (`── Scene Title ──`).
+* **Responsive Async Loading & Cache**: Opening large novels or selecting root folders like **Manuscript** loads scenes in a background thread with an animated spinner, live progress bar, and scene counter while locking controls against conflicting clicks. Unchanged scenes are cached by disk `(mtime, size)` so returning to **Manuscript** is fast.
+* **Research & Notes Toggle**: Check **Show all project folders (Research/Notes)** at the bottom of the Binder to view non-Draft folders when needed.
+* **Native Inspector Comments**: Editorial reads and writes Scrivener 3's native `content.comments` XML and `{\*\Scrv_annot ...}` markers cleanly.
+* **Commercial-Safe Round-Trip Guards**:
+  * Refuses to open or overwrite a project that is currently open in Scrivener (`Files/user.lock`).
+  * Checks on-disk `content.rtf` timestamp/size before saving to warn against external cloud-sync or Scrivener changes (`ScrivenerConflictError`).
+  * Writes only dirty scenes atomically, syncs `Files/search.indexes`, saves rolling backups in AppData, and leaves `.scrivx` structure, Synopses, Labels, and Snapshots untouched.
+  * Preserves RTF tables, inline images, native lists, soft breaks (`\line`), bare-domain hyperlinks, Inspector Footnotes, and custom `{\*\...}` groups verbatim via protected tokens across edits, saves, and crash recovery.
 
 ---
 

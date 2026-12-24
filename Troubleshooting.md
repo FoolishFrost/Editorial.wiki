@@ -37,6 +37,10 @@
 - It also depends on GitHub API availability.
 - Network filtering or corporate firewall rules can block the request.
 
+## Scrivener project won't open or save (`user.lock` or external conflict)
+- **Project is open in Scrivener (`Files/user.lock` detected):** Close the project in Scrivener before opening or saving it in Editorial. Editorial refuses to touch locked `.scriv` packages to protect your manuscript from corruption.
+- **External changes detected on save:** If Scrivener or a cloud sync service (Dropbox, OneDrive, iCloud) modified a scene's `content.rtf` after Editorial opened it, Editorial prompts before overwriting. Choose **No** and use **File → Save Scrivener Project As…** to keep both versions safely.
+
 ## Packaged EXE fails to start
 - Download the latest installer or portable ZIP from the current release page.
 - If you are testing an older local build, replace it with the newest release build.

@@ -11,6 +11,7 @@ The **Help** menu provides links to documentation, update checkers, and branding
 * **What it does**: A cascade sub-menu containing targeted links to the manual sections for specific top menu bars:
   * File Menu Reference
   * Edit Menu Reference
+  * Format Menu Reference
   * View Menu Reference
   * Punctuation Menu Reference
   * Tools Menu Reference
@@ -24,7 +25,7 @@ The **Help** menu provides links to documentation, update checkers, and branding
 
 ## About Editorial
 * **What it does**: Opens a modal showing:
-  * Application version (e.g., `2.0.0`)
+  * Application version (e.g., `2.1.3`)
   * Developer metadata (Foolish Designs, John Bowden, support email)
   * Local Git commit hash and tag information if running from a git repository clone.
 

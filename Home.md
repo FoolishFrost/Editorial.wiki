@@ -5,12 +5,15 @@
 Editorial is a fiction-focused desktop editor for drafting, revision, and fast style-analysis passes.
 
 ## Current Release
-- Latest release page: https://github.com/FoolishFrost/Editorial/releases/tag/v2.0.2
-- Installer download: https://github.com/FoolishFrost/Editorial/releases/download/v2.0.2/Editorial-Setup-2.0.2.exe
-- Portable download: https://github.com/FoolishFrost/Editorial/releases/download/v2.0.2/Editorial-2.0.2-portable.zip
-- SHA-256 checksums: https://github.com/FoolishFrost/Editorial/releases/download/v2.0.2/SHA256SUMS.txt
+- Latest release page: https://github.com/FoolishFrost/Editorial/releases/tag/v2.1.3
+- Installer download: https://github.com/FoolishFrost/Editorial/releases/download/v2.1.3/Editorial-Setup-2.1.3.exe
+- Portable download: https://github.com/FoolishFrost/Editorial/releases/download/v2.1.3/Editorial-2.1.3-portable.zip
+- SHA-256 checksums: https://github.com/FoolishFrost/Editorial/releases/download/v2.1.3/SHA256SUMS.txt
 - Release notes: [[Release Notes]]
 - Source repository: https://github.com/FoolishFrost/Editorial
+
+![Editorial Scrivener 3 Binder and Formatted View](https://raw.githubusercontent.com/FoolishFrost/Editorial/main/help/img/scrivener_binder.jpg)
+*Editorial editing a multi-scene Scrivener 3 project in Formatted View (public-domain example: Mary Shelley's Frankenstein).*
 
 ## Start Here
 - [[Installation and Upgrading]]
@@ -29,7 +32,7 @@ Editorial is a fiction-focused desktop editor for drafting, revision, and fast s
 - [[Help Menu Reference]]
 
 ## What Editorial Does
-Editorial keeps the writing experience focused on fiction work—with native **Word (`.docx`) round-trip support**, **Simple View & Formatted View**, **rich copy/paste**, and **format-aware Undo/Redo**—while letting you run 15 targeted analysis modes (plus N-gram Scan) against the current draft:
+Editorial keeps the writing experience focused on fiction work—with native **Scrivener 3 (`.scriv`) project support**, **Word (`.docx`) and RTF (`.rtf`) round-trip support**, **Simple View & Formatted View**, **5 color themes**, **rich copy/paste**, and **format-aware Undo/Redo**—while letting you run 15 targeted analysis modes (plus N-gram Scan and Diagnostic Summary Reports) against the current draft:
 
 - [Filter Words](Tools-Menu-Reference#1-filter-words) — catches sensory perception verbs (*saw, heard, felt, noticed*) that create distance between reader and character, with POV-aware highlighting.
 - [Weak Modifiers](Tools-Menu-Reference#2-weak-modifiers) — highlights weak qualifiers (*very, really, slightly, suddenly*) and `-ly` adverbs so you can tighten prose with stronger verbs.
@@ -59,15 +62,17 @@ Each mode can be selected from the toolbar or the Tools menu. Only one mode is a
 
 ## Menus At A Glance
 ### File
-- New
-- Open (`.docx`, `.txt`, `.md`)
+- New (`Ctrl+N`)
+- Open (`.docx`, `.rtf`, `.txt`, `.md`) (`Ctrl+O`)
 - Open Recent
-- Save / Save As
-- Settings
+- Save (`Ctrl+S`) / Save As (`Ctrl+Shift+S`)
+- Open Scrivener Project (`.scriv`)…
+- Save Scrivener Project / Save Scrivener Project As…
+- Settings…
 - Exit
 
 ### Edit
-- Undo / Redo (text + formatting + notes)
+- Undo / Redo (text + formatting + notes + single-step bulk transforms)
 - Cut / Copy / Paste (Rich `CF_HTML` in Formatted View)
 - Paste Plain Text (`Ctrl+Shift+V`)
 - Select All
@@ -85,6 +90,8 @@ Each mode can be selected from the toolbar or the Tools menu. Only one mode is a
 - Indent First Line
 - Formatted View (Simple View vs. Formatted View + Format Menu & Toolbar)
 - Show Document Highlights
+- Theme (System, Dark, Light, Sepia, High Contrast)
+- Manuscript Outline / Scrivener Binder (`Ctrl+Shift+O`)
 - Zoom In / Zoom Out (proportional in Formatted View)
 
 ### Punctuation
@@ -98,13 +105,16 @@ Each mode can be selected from the toolbar or the Tools menu. Only one mode is a
 - Rhythm & Pacing / Sentence Architecture / Sticky Sentences / Crutch Words / Proximity Echo Radar / Cliches / Redundancies
 - Dialogue Tags / Punctuation / Spelling Checker / Consistency Checker
 - Refresh (`F5`)
-- Character / POV Names...
-- Word Count...
+- Live Paragraph Analysis (Auto)
+- Character / POV Names…
+- Word Count…
+- Diagnostic Summary Report…
 
 ### Help
-- Docs
+- Docs (`F1`)
+- Menu Reference
 - Check for Updates
 - About Editorial
 
 ## Version
-Current manual version: **2.0.2**.
+Current manual version: **2.1.3**.

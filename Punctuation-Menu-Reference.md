@@ -17,16 +17,13 @@ Unlike the real-time highlighter tools under the Tools menu, these commands perf
 * **Why it matters**: Useful when exporting or publishing to platforms that do not support unicode typography, or when preparing plain-text formatting drafts.
 
 ### 3. Convert Ellipses to Standard
-* **What it does**: Standardizes all ellipsis variants (like three periods without spaces, or the single `…` unicode character) into spaced periods (`. . .`).
-* **Why it matters**: Spaced ellipses are standard in many traditional US English fiction styles (e.g., Chicago Manual of Style).
+* **What it does**: Standardizes all ellipsis variants (spaced periods `. . .`, four-dot slips `....`, or the single `…` unicode character) into standard unspaced three dots (`...`).
+* **Why it matters**: Keeps manuscript ellipsis formatting consistent across the entire book.
 
 ### 4. Convert Ellipses to Character
 * **What it does**: Replaces spaced periods (`. . .`) or three adjacent periods (`...`) with the single unicode ellipsis character (`…`).
 * **Why it matters**: Often requested for modern e-book publishing or when strict character/word count economy is required.
 
 ### 5. Clean Whitespace
-* **What it does**: Cleans up formatting inconsistencies by:
-  - Trimming trailing space characters from the end of all lines.
-  - Normalizing tab characters.
-  - Collapsing multiple consecutive empty lines to maintain a clean layout.
-* **Why it matters**: Prevents compile and typesetting layout issues during export.
+* **What it does**: Removes trailing spaces/tabs from line ends and collapses multiple consecutive spaces/tabs into a single space. Intentionally leaves blank lines and trailing scene breaks untouched.
+* **Why it matters**: Eliminates accidental double spaces and trailing whitespace cleanly in milliseconds (even across 100,000+ word Scrivener novels) while preserving rich formatting, Scrivenings scene dividers, and single-step `Ctrl+Z` Undo.

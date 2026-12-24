@@ -8,8 +8,17 @@ The **View** menu configures layout options, typography sizing, and visual helpe
 * **Simple View**: Hides the **Format** menu and formatting toolbar and renders flat monospace text for distraction-free prose editing while safely preserving all underlying `.docx` formatting tags until you switch back or save.
 
 ## Show Document Highlights
-* **What it does**: Toggles visibility of Word-style document highlights (Yellow, Cyan, Green, Pink, Gray) on screen without deleting them from your manuscript.
+* **What it does**: Toggles visibility of Word/Scrivener document highlights (Yellow, Cyan, Green, Pink, Gray) on screen without deleting them from your manuscript.
 * **Best Use**: Temporarily hide manuscript highlights when running an Editorial analysis mode so analysis highlights stand out cleanly.
+
+## Theme
+* **What it does**: Switch instantly between **System (Auto)**, **Dark (Catppuccin)**, **Light**, **Sepia (Paper)**, and **High Contrast (Color-Blind Safe)**.
+
+## Manuscript Outline
+* **Shortcut**: `Ctrl+Shift+O`
+* **What it does**: Toggles the resizable left navigation sidebar. For `.docx`, `.rtf`, `.txt`, and `.md` manuscripts, it lists chapters, headings, and scene breaks with word counts and active-mode hit counts. For open Scrivener 3 (`.scriv`) projects, it displays the interactive **Scrivener Binder** tree.
+
+![Editorial Light Theme with Binder and N-gram Scan](https://raw.githubusercontent.com/FoolishFrost/Editorial/main/help/img/ngram_light_theme.jpg)
 
 ## Line Numbers
 * **What it does**: Toggles the visibility of the left-hand line numbering panel.

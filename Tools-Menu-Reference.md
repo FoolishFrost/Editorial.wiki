@@ -13,6 +13,8 @@ Editorial features sixteen analysis tools (15 exclusive modes grouped by editing
   * Instead of: *"He realized he was lost"*, write: *"The trees looked unfamiliar. None of the trail markers matched."*
 * **Shortcut**: `Ctrl+Shift+F`
 
+![Filter Words Mode](https://raw.githubusercontent.com/FoolishFrost/Editorial/main/help/img/filter_words_mode.jpg)
+
 ---
 
 ## 2. Weak Modifiers
@@ -79,6 +81,8 @@ Editorial features sixteen analysis tools (15 exclusive modes grouped by editing
   * Stacks of cool colors indicate choppy, rapid lines that read like a primer.
   * Restructure sentences to vary their lengths for a musical flow.
 * **Shortcut**: `Ctrl+Shift+M`
+
+![Rhythm and Pacing Mode](https://raw.githubusercontent.com/FoolishFrost/Editorial/main/help/img/rhythm_pacing_mode.jpg)
 
 ---
 
@@ -198,6 +202,16 @@ The Spelling Checker also detects commonly confused words, homophones, and misus
 * **Toolbar & Navigation**:
   * **Ignore Dialogue** (checked by default) skips crutch words inside quotation marks.
   * Step through hits with `F3` / `Shift+F3` and re-scan with `F5`.
+
+---
+
+## Additional Tools Utilities
+* **Live Paragraph Analysis (Auto)**: Optional toggle under `Tools` that incrementally re-analyzes edited paragraphs after a short typing pause while keeping typing responsive.
+* **Character / POV Names…**: Manage your book-specific POV character names list (stored in `<manuscript>.editorial.json`).
+* **Word Count…**: Displays total words, characters, paragraphs, and estimated print page count.
+* **Diagnostic Summary Report…**: Generates and exports a standalone HTML or Markdown manuscript diagnostic report summarizing mode counts and style metrics.
+
+![N-gram Scan Drawer](https://raw.githubusercontent.com/FoolishFrost/Editorial/main/help/img/ngram_light_theme.jpg)
 
 ---
 See also: [[Home]], [[File Menu Reference]], [[Edit Menu Reference]], [[Punctuation Menu Reference]]
