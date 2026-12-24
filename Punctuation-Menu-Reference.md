@@ -1,29 +1,15 @@
 # Punctuation Menu Reference
 
-The **Punctuation** menu provides automated cleanup actions to format quotation marks, ellipses, and general whitespace within your drafts.
+Automated cleanup utilities that standardize manuscript typography in one undoable step while preserving your scroll position and cursor location. Each command runs on your current selection—or on the entire document if nothing is selected.
 
-Unlike the real-time highlighter tools under the Tools menu, these commands perform active, one-time text transformations on the entire document.
+* **Convert to Smart Quotes:** Replaces straight quotes (`"` and `'`) with directional curly quotes (`“ ” ‘ ’`), properly handling opening/closing dialogue, internal contractions (`don’t`), and plural possessives.
+* **Convert to Straight Quotes:** Converts curly quotes back to plain straight quotes (useful for Markdown or plain-text compilers).
+* **Convert Ellipses to Standard (...):** Normalizes spaced ellipses (`. . .`), Unicode ellipses (`…`), and four-dot slips (`....`) to standard three dots (`...`).
+* **Convert Ellipses to Character (…):** Replaces three-dot ellipses with the single Unicode ellipsis character (`…`).
+* **Clean Whitespace:** Removes trailing spaces/tabs from line ends and collapses accidental double spaces into single spaces. Intentionally leaves blank lines and trailing scene breaks untouched.
+
+> [!TIP]
+> **Tip:** All Punctuation menu utilities use fast surgical edits that preserve rich formatting and Scrivenings scene dividers—even across 100,000+ word manuscripts—and create a single instant undo checkpoint (`Ctrl+Z` / `Ctrl+Y`).
 
 ---
-
-## Menu Commands
-
-### 1. Convert to Smart Quotes
-* **What it does**: Replaces standard straight double (`"`) and single (`'`) quotes with typographical curly quotes (`“`, `”`, `‘`, `’`).
-* **Why it matters**: Standard curly quotes are the expected format for professional publication and typesetting. This utility scans context (spaces, word starts/ends) to correctly orient opening and closing curls.
-
-### 2. Convert to Straight Quotes
-* **What it does**: Replaces curly quotes (`“`, `”`, `‘`, `’`) with standard straight quotes (`"`, `'`).
-* **Why it matters**: Useful when exporting or publishing to platforms that do not support unicode typography, or when preparing plain-text formatting drafts.
-
-### 3. Convert Ellipses to Standard
-* **What it does**: Standardizes all ellipsis variants (spaced periods `. . .`, four-dot slips `....`, or the single `…` unicode character) into standard unspaced three dots (`...`).
-* **Why it matters**: Keeps manuscript ellipsis formatting consistent across the entire book.
-
-### 4. Convert Ellipses to Character
-* **What it does**: Replaces spaced periods (`. . .`) or three adjacent periods (`...`) with the single unicode ellipsis character (`…`).
-* **Why it matters**: Often requested for modern e-book publishing or when strict character/word count economy is required.
-
-### 5. Clean Whitespace
-* **What it does**: Removes trailing spaces/tabs from line ends and collapses multiple consecutive spaces/tabs into a single space. Intentionally leaves blank lines and trailing scene breaks untouched.
-* **Why it matters**: Eliminates accidental double spaces and trailing whitespace cleanly in milliseconds (even across 100,000+ word Scrivener novels) while preserving rich formatting, Scrivenings scene dividers, and single-step `Ctrl+Z` Undo.
+See also: [[Home]] · [[Edit Menu Reference]] · [Punctuation Mode](Punctuation-Mode)

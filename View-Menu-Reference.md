@@ -1,39 +1,17 @@
 # View Menu Reference
 
-The **View** menu configures layout options, typography sizing, and visual helpers.
+Controls display layout, color themes, Manuscript Outline / Binder visibility, formatting visibility, document highlights, and editor zoom.
 
-## Formatted View
-* **What it does**: Switches between **Formatted View** and **Simple View**.
-* **Formatted View**: Displays the **Format** menu and formatting toolbar and renders document typography—font family, font size, **Bold** (`Ctrl+B`), *Italic* (`Ctrl+I`), Underline (`Ctrl+U`), Strikethrough, Text Color, 5 Highlight colors (Yellow, Cyan, Green, Pink, Gray), Paragraph Alignment (Left, Center, Right, Justify), Headings (`H1`–`H3`), and inline Word Comments/Notes.
-* **Simple View**: Hides the **Format** menu and formatting toolbar and renders flat monospace text for distraction-free prose editing while safely preserving all underlying `.docx` formatting tags until you switch back or save.
+* **Line Numbers:** Shows or hides the line-number column along the left edge of the editor.
+* **Indent First Line:** Applies a print-style first-line indent to narrative paragraphs (leaving centered and right-aligned lines flush) without inserting real tab characters into your file.
+* **Formatted View:** Toggles between [Formatted View](Formatting-and-Word-Documents) (shows the **Format** menu and formatting toolbar and renders fonts, sizes, bold/italic/underline/strikethrough, colors, highlights, alignment, headings, and Word/Scrivener comments) and **Simple View** (hides the Format menu and formatting toolbar and renders flat monospace text while keeping all underlying formatting intact).
+* **Show Document Highlights:** Toggles visibility of Word/Scrivener document highlights (Yellow, Cyan, Green, Pink, Gray) on screen without deleting them from your manuscript—helpful when running an Editorial analysis pass over a heavily highlighted draft.
+* **Theme:** Switch instantly between **System (Auto)**, **Dark (Catppuccin)**, **Light**, **Sepia (Paper)**, and **High Contrast (Color-Blind Safe)**.
+* **Manuscript Outline** `Ctrl+Shift+O`: Toggles the resizable left sidebar. For standalone files (`.docx`, `.rtf`, `.txt`, `.md`), it lists chapters, headings, and scene breaks with word counts and active-mode hit counts; for open Scrivener 3 projects, it displays the interactive **Scrivener Binder** tree.
+* **Zoom In** `Ctrl+=` / **Zoom Out** `Ctrl+-` (or `Ctrl+MouseWheel`): Scales text size smoothly on screen. In Formatted View, explicit document point sizes scale proportionally without altering the saved font sizes.
 
-## Show Document Highlights
-* **What it does**: Toggles visibility of Word/Scrivener document highlights (Yellow, Cyan, Green, Pink, Gray) on screen without deleting them from your manuscript.
-* **Best Use**: Temporarily hide manuscript highlights when running an Editorial analysis mode so analysis highlights stand out cleanly.
-
-## Theme
-* **What it does**: Switch instantly between **System (Auto)**, **Dark (Catppuccin)**, **Light**, **Sepia (Paper)**, and **High Contrast (Color-Blind Safe)**.
-
-## Manuscript Outline
-* **Shortcut**: `Ctrl+Shift+O`
-* **What it does**: Toggles the resizable left navigation sidebar. For `.docx`, `.rtf`, `.txt`, and `.md` manuscripts, it lists chapters, headings, and scene breaks with word counts and active-mode hit counts. For open Scrivener 3 (`.scriv`) projects, it displays the interactive **Scrivener Binder** tree.
-
-![Editorial Light Theme with Binder and N-gram Scan](https://raw.githubusercontent.com/FoolishFrost/Editorial/main/help/img/ngram_light_theme.jpg)
-
-## Line Numbers
-* **What it does**: Toggles the visibility of the left-hand line numbering panel.
-* **Best Use**: Visible by default. Useful to keep active for referencing locations during collaborative editing or critique sessions.
-
-## Indent First Line
-* **What it does**: Toggles automatic first-line indents (standard indent size) for paragraphs.
-* **Best Use**: Enabled by default to provide a book-layout reading experience while keeping drafts formatted as standard text.
-* **Under the Hood**: Wrapped line continuations stay flush to the left margins (`lmargin1=px`, `lmargin2=0`), ensuring only the start of each paragraph is indented (centered and right-aligned lines stay flush).
-
-## Zoom In / Zoom Out
-* **Actions**:
-  * Zoom In: `Ctrl+Plus` / `Ctrl+=` (or `Ctrl+MouseWheelUp`)
-  * Zoom Out: `Ctrl+Minus` (or `Ctrl+MouseWheelDown`)
-* **Best Use**: Adjusts display font sizes dynamically to improve readability. In **Formatted View**, explicit `.docx` font sizes scale proportionally on screen without altering the saved document's point sizes.
+![Editorial Light Theme with Binder sidebar and N-gram Scan drawer](https://raw.githubusercontent.com/FoolishFrost/Editorial/main/help/img/ngram_light_theme.jpg)
+*Editorial in **Light** theme with the resizable Binder sidebar and the N-gram Scan drawer open.*
 
 ---
-See also: [[Home]], [[Tools Menu Reference]]
+See also: [[Home]] · [Formatting, Word, RTF & Scrivener](Formatting-and-Word-Documents) · [[Tools Menu Reference]]
