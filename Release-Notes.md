@@ -2,6 +2,11 @@
 
 Historical release notes for Editorial desktop builds.
 
+## Notes For 2.1.7
+* **Unified `Simultaneous` Archetype (No Extra Checkbox):** Mid-sentence *as/while* action clauses and trailing `, -ing` participial tails are now classified straight into Sentence Architecture's **Simultaneous** archetype alongside front-loaded *As/When/While* setups—removing the extra toolbar checkbox, enabling 3+ consecutive stacking automatically, and letting one bottom legend pill control all of them together.
+* **Persistent Bottom Key Filters Within Sentence Architecture:** Turning off archetype pills on the bottom status bar now stays preserved across `F5` refreshes, **Ignore Dialogue** toggles, and theme changes, resetting cleanly only when you leave Sentence Architecture for another mode.
+* **Smart Filtered `F3` Stepping:** When hiding other pills to spotlight specific archetypes (such as **Simultaneous**), `F3` / `Shift+F3` steps directly through every visible match of those archetypes.
+
 ## Notes For 2.1.6
 * **Simultaneous Clauses in Sentence Architecture:** Spotlights mid-sentence *as/while* action clauses and trailing `, -ing` participial tails via a toggleable toolbar checkbox and clickable `Simul. Clause` legend pill (skipping similes, roles, and idioms), plus live legend-filtered heatmap redraws and `F3`/`Shift+F3` stepping.
 * **Live Heatmap & Hit-Count Refresh:** **Tools → Live Paragraph Analysis (Auto)** now refreshes the left-gutter heatmap and toolbar hit counter automatically as you edit across all 10 live-capable modes.
