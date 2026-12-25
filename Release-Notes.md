@@ -2,6 +2,11 @@
 
 Historical release notes for Editorial desktop builds.
 
+## Notes For 2.1.4
+* **New 3-Page Welcome & Tips Window (`Help → Welcome & Tips…`):** Greets writers with Editorial's custom anti-aliased bull-horned **`E`** wordmark, hand-editing philosophy, a prominent backup-first safety warning for `.docx`, `.rtf`, and Scrivener projects, a guide to the **`ⓘ`** context-help buttons and offline/online manuals, and five quick workflow Tips & Tricks. Theme-aware across all 5 built-in themes with a persistent *Show on startup* checkbox.
+* **Full Offline Help & GitHub Wiki Parity:** Polished all 25 built-in offline Help pages (consistent sidebars, refreshed Format/Edit/Help references, and embedded Welcome screenshot) and expanded the GitHub Wiki to 16 dedicated per-tool pages matching the offline manual 1-to-1.
+* **Release Quality & CI Hardening:** Added `PUBLICATION_CHECKLIST.md`, `scripts/verify_release_ready.py`, `scripts/sync_help_to_wiki.py`, automated doc/dialog tests, and a 3-attempt spaCy download retry in GitHub Actions CI.
+
 ## Notes For 2.1.3
 * **Native Scrivener 3 (`.scriv`) Project Support:** Open Scrivener 3 projects directly (`File → Open Scrivener Project (.scriv)…`) with a resizable **Binder** tree, seamless **Scrivenings** multi-scene editing with protected divider bars, optional **Show all project folders (Research/Notes)** toggle, native **Inspector Comments** (`content.comments`), dirty-only atomic saves (`Files/search.indexes` sync + rolling backups), hard `Files/user.lock` protection, and pre-save external cloud-sync conflict detection.
 * **Animated Async Loading Overlay & Scene Cache:** Opening big `.scriv` novels or clicking root folders like **Manuscript** runs asynchronously with a live animated spinner, progress bar, and scene counter while locking controls against conflicting clicks; unchanged scenes are cached by `(mtime, size)` so returning to **Manuscript** is fast.
