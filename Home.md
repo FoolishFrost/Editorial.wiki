@@ -13,10 +13,10 @@
 <img src="https://raw.githubusercontent.com/FoolishFrost/Editorial/main/help/img/welcome_dialog.jpg" alt="Editorial Welcome &amp; Safety Overview" width="600" />
 
 ## Current Release
-- Latest release page: https://github.com/FoolishFrost/Editorial/releases/tag/v2.1.4
-- Installer download: https://github.com/FoolishFrost/Editorial/releases/download/v2.1.4/Editorial-Setup-2.1.4.exe
-- Portable download: https://github.com/FoolishFrost/Editorial/releases/download/v2.1.4/Editorial-2.1.4-portable.zip
-- SHA-256 checksums: https://github.com/FoolishFrost/Editorial/releases/download/v2.1.4/SHA256SUMS.txt
+- Latest release page: https://github.com/FoolishFrost/Editorial/releases/tag/v2.1.5
+- Installer download: https://github.com/FoolishFrost/Editorial/releases/download/v2.1.5/Editorial-Setup-2.1.5.exe
+- Portable download: https://github.com/FoolishFrost/Editorial/releases/download/v2.1.5/Editorial-2.1.5-portable.zip
+- SHA-256 checksums: https://github.com/FoolishFrost/Editorial/releases/download/v2.1.5/SHA256SUMS.txt
 - Release notes: [[Release Notes]]
 - Source repository: https://github.com/FoolishFrost/Editorial
 
@@ -168,4 +168,4 @@ Editorial is built for full-length novels of 100,000+ words and gives you two fa
 - About Editorial
 
 ## Version
-Current manual version: **2.1.4**.
+Current manual version: **2.1.5**.

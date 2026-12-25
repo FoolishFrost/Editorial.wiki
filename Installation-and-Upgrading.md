@@ -1,20 +1,20 @@
 # Installation and Upgrading
 
 ## Downloads
-- Installer: https://github.com/FoolishFrost/Editorial/releases/download/v2.1.4/Editorial-Setup-2.1.4.exe
-- Portable ZIP: https://github.com/FoolishFrost/Editorial/releases/download/v2.1.4/Editorial-2.1.4-portable.zip
-- SHA-256 Checksums: https://github.com/FoolishFrost/Editorial/releases/download/v2.1.4/SHA256SUMS.txt
-- Release page: https://github.com/FoolishFrost/Editorial/releases/tag/v2.1.4
+- Installer: https://github.com/FoolishFrost/Editorial/releases/download/v2.1.5/Editorial-Setup-2.1.5.exe
+- Portable ZIP: https://github.com/FoolishFrost/Editorial/releases/download/v2.1.5/Editorial-2.1.5-portable.zip
+- SHA-256 Checksums: https://github.com/FoolishFrost/Editorial/releases/download/v2.1.5/SHA256SUMS.txt
+- Release page: https://github.com/FoolishFrost/Editorial/releases/tag/v2.1.5
 
 ## Install With the Installer
-1. Download Editorial-Setup-2.1.4.exe.
+1. Download Editorial-Setup-2.1.5.exe.
 2. Run the installer.
 3. Accept any Windows prompts you trust for this release.
 4. Finish setup.
 5. Launch Editorial from the Start Menu or desktop shortcut.
 
 ## Use the Portable Build
-1. Download Editorial-2.1.4-portable.zip.
+1. Download Editorial-2.1.5-portable.zip.
 2. Extract the ZIP to a folder you control.
 3. Run Editorial.exe from the extracted folder.
 
