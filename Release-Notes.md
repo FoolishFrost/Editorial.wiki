@@ -2,6 +2,13 @@
 
 Historical release notes for Editorial desktop builds.
 
+## Notes For 2.1.6
+* **Simultaneous Clauses in Sentence Architecture:** Spotlights mid-sentence *as/while* action clauses and trailing `, -ing` participial tails via a toggleable toolbar checkbox and clickable `Simul. Clause` legend pill (skipping similes, roles, and idioms), plus live legend-filtered heatmap redraws and `F3`/`Shift+F3` stepping.
+* **Live Heatmap & Hit-Count Refresh:** **Tools → Live Paragraph Analysis (Auto)** now refreshes the left-gutter heatmap and toolbar hit counter automatically as you edit across all 10 live-capable modes.
+* **Multi-Word Chapter Prefix Learning (`Set Ch.`):** Fixed `Set Ch.` in the Outline sidebar to learn 1–3 word prefixes (e.g., `Case File #2: Sister Sister` → `Case File #`) without prose false positives.
+* **Automatic Scene Breaks (`***`) on Scrivener Cross-Scene Copy:** Copying across Scrivener scene divider bars in Scrivenings mode now inserts `***` (or your custom scene-break token) between scenes in both plain-text and rich formatted copies.
+* **`breech` / `breach` Word Confusion Rules:** Added bidirectional `breech`/`breach` rules (with inflections) to Spelling Checker & Word Confusion.
+
 ## Notes For 2.1.5
 * **Expanded 6-Page Welcome & Tips Onboarding (`Help → Welcome & Tips…`):** Added three new practical onboarding pages in natural new-user order—*Before Your First Pass*, *Which Tool for Which Problem?*, and *Fast Navigation & Shortcuts*—plus an updated *Making Editorial Fit Your Voice* page.
 * **Heatmap Scrubbing & Middle-Mouse Rapid Scroll Documentation:** Documented left-gutter heatmap click-and-drag scrubbing, viewport frames, multi-color lanes, and accelerated middle-mouse drag-scrolling across the Welcome dialog, built-in offline manual, `README.md`, and GitHub Wiki.
