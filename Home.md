@@ -61,9 +61,25 @@ Editorial keeps the writing experience focused on fiction work—with native **S
 
 Each mode can be selected from the toolbar or the Tools menu. Only one mode is active at a time.
 
+## Before Your First Pass
+1. **Always work on a backup copy:** Before opening any `.docx`, `.rtf`, or Scrivener (`.scriv`) project, keep a safe copy elsewhere (and close the project in Scrivener before opening `.scriv` in Editorial).
+2. **Add Character & POV Names first (`Tools → Character / POV Names…`):** Spend 30 seconds entering character and place names. That one list upgrades **four tools at once**—[Spell Checking](Spell-Checking), POV-aware [Filter Words](Filter-Words), [Proximity Echo Radar](Proximity-Echo-Radar) (`Ignore POV Names`), and [Consistency Checker](Consistency-Checker)'s near-miss name typo alerts.
+3. **Triage with a Diagnostic Report (`Tools → Diagnostic Summary Report…`):** Run a quick overview report to spot which 2–3 prose habits actually show up heavy in *this* manuscript instead of feeling pressured to run all 15 modes.
+4. **Highlights are signals, not errors:** You are not trying to get to zero highlights—you are hunting dense clusters and repeating habits where tightening a line will sharpen the scene.
+5. **Why highlights wait while you type:** Editorial avoids keystroke lag on 100,000+ word books. Press `F5` (or click **Refresh**) to rescan after editing, or toggle **Tools → Live Paragraph Analysis (Auto)** if you prefer automatic paragraph updates.
+
+## Which Tool for Which Problem?
+| If your draft feels… | Start with these tools |
+|---|---|
+| Prose feels distant or "told" | [Filter Words](Filter-Words) · [Emotion Catcher](Emotion-Catcher) · [Passive Voice](Passive-Voice) |
+| Pacing drags or feels choppy | [Rhythm and Pacing](Rhythm-and-Pacing) · [Sentence Architecture](Sentence-Architecture) · [Sticky Sentences](Sticky-Sentences) |
+| Repeating words or pet tics | [N-gram Scan](N-gram-Scan) · [Crutch Words](Crutch-Words) · [Proximity Echo Radar](Proximity-Echo-Radar) |
+| Dialogue reads stiff or messy | [Dialogue Tags](Dialogue-Tags) · [Punctuation](Punctuation-Mode) |
+| Final proof before beta readers / print | [Spell Checking](Spell-Checking) · [Consistency Checker](Consistency-Checker) · [Punctuation](Punctuation-Mode) |
+
 ## Typical Workflow
 1. Open or paste your draft.
-2. Pick an analysis mode from the toolbar or Tools menu, or click N-gram Scan.
+2. Pick an analysis mode from the toolbar or Tools menu, or click N-gram Scan. (Click the `ⓘ` button beside the dropdown anytime for that tool's guide.)
 3. Review highlights, step through hits with `◀`/`▶` (`F3`/`Shift+F3`), scrub the left-gutter density heatmap, or hold middle-click and drag for rapid scroll.
 4. Edit the text (or right-click for Quick Fixes).
 5. Press `F5` or click **Refresh** when the mode indicates changes are pending.
@@ -77,6 +93,22 @@ Editorial is built for full-length novels of 100,000+ words and gives you two fa
   - **Reading the Colors:** Brighter, denser bands pinpoint chapters with heavy concentrations of hits, while dark stretches are clean. Multi-category modes paint specialized lanes—such as split **red/blue** bars in [Spell Checking](Spell-Checking) (typos vs. word confusions), split **green/amber** bars in [Consistency Checker](Consistency-Checker) Focus mode (majority vs. minority variants), a **cool-to-warm** sentence-length barcode in [Rhythm and Pacing](Rhythm-and-Pacing), a **6-color** opener barcode in [Sentence Architecture](Sentence-Architecture), and an amber warning-dot band in [Punctuation](Punctuation-Mode).
 - **Middle-Mouse Rapid Drag-Scroll (Windows & Linux):** Press and hold the **middle mouse button** (click and hold your scroll wheel) anywhere inside the text editor, then drag the mouse up or down. Editorial scrolls at an accelerated rate so you can sweep briskly through long scenes or entire chapters while visually scanning color highlights—release the wheel to stop right where your eye catches a cluster.
 - **Hit Stepping & Outline:** Use `◀`/`▶` (`Shift+F3` / `F3`) to jump strictly from hit to hit, or press `Ctrl+Shift+O` to jump by chapter or Scrivener scene in the Outline / Binder sidebar.
+
+## Keyboard & Mouse Shortcuts Cheat Sheet
+| Control | Action |
+|---|---|
+| **Click / Drag Left Heatmap** | Click or hold-drag the left density bar to scrub anywhere in the manuscript |
+| **Middle-Click + Drag** | Hold scroll wheel and drag in text for rapid accelerated scroll (Windows & Linux) |
+| `F3` / `Shift+F3` | Step forward / backward from hit to hit (`◀` / `▶`) |
+| `F5` | Rescan and refresh highlights after making edits |
+| `Ctrl+Shift+O` | Toggle Manuscript Outline / Scrivener Binder sidebar |
+| `Ctrl+Shift+V` | Paste Plain Text (strips formatting from clipboard) |
+| `Ctrl+Alt+M` | Add or edit an inline Note / Word or Scrivener Comment |
+| `Ctrl+=` / `Ctrl+-` / `Ctrl+Wheel` | Zoom text proportionally (`F1` opens the Offline Manual) |
+
+## Making Editorial Fit Your Voice
+- **Teach Editorial with Right-Click:** You don't have to dig into settings files to customize lists—right-click any flagged word for one-click Quick Fixes, or highlight any 1–5 word phrase in your draft and right-click to add it straight to **Crutch Words**, **POV Names**, your **Custom Dictionary**, or other customizable mode lists.
+- **Per-Book Settings (`.editorial.json`):** Editorial automatically saves each manuscript's POV names, ignored consistency pairs, and mode thresholds in a sidecar file (`<manuscript>.editorial.json`) beside your book so different novels never cross-contaminate.
 
 ## Menus At A Glance
 ### File
