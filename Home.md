@@ -64,9 +64,19 @@ Each mode can be selected from the toolbar or the Tools menu. Only one mode is a
 ## Typical Workflow
 1. Open or paste your draft.
 2. Pick an analysis mode from the toolbar or Tools menu, or click N-gram Scan.
-3. Review highlights, step through hits with `◀`/`▶` (`F3`/`Shift+F3`), and use the aligned left-gutter density map.
+3. Review highlights, step through hits with `◀`/`▶` (`F3`/`Shift+F3`), scrub the left-gutter density heatmap, or hold middle-click and drag for rapid scroll.
 4. Edit the text (or right-click for Quick Fixes).
 5. Press `F5` or click **Refresh** when the mode indicates changes are pending.
+
+## Navigating Long Manuscripts (Heatmaps & Rapid Scroll)
+Editorial is built for full-length novels of 100,000+ words and gives you two fast visual ways to sweep through a draft without losing your place:
+
+- **Left-Gutter Heatmaps & Density Maps:** Whenever an analysis mode or **N-gram Scan** selection is active, a vertical bird's-eye map of your *entire* manuscript (top = beginning, bottom = end) appears along the left edge of the editor:
+  - **Viewport Frame:** A subtle highlighted band marks the exact slice of the manuscript currently visible on screen.
+  - **Click or Click-and-Drag Scrubbing:** Left-click any band to jump straight to that cluster of hits, or **hold left-click and drag up or down** along the bar to scrub smoothly across the whole book in real time.
+  - **Reading the Colors:** Brighter, denser bands pinpoint chapters with heavy concentrations of hits, while dark stretches are clean. Multi-category modes paint specialized lanes—such as split **red/blue** bars in [Spell Checking](Spell-Checking) (typos vs. word confusions), split **green/amber** bars in [Consistency Checker](Consistency-Checker) Focus mode (majority vs. minority variants), a **cool-to-warm** sentence-length barcode in [Rhythm and Pacing](Rhythm-and-Pacing), a **6-color** opener barcode in [Sentence Architecture](Sentence-Architecture), and an amber warning-dot band in [Punctuation](Punctuation-Mode).
+- **Middle-Mouse Rapid Drag-Scroll (Windows & Linux):** Press and hold the **middle mouse button** (click and hold your scroll wheel) anywhere inside the text editor, then drag the mouse up or down. Editorial scrolls at an accelerated rate so you can sweep briskly through long scenes or entire chapters while visually scanning color highlights—release the wheel to stop right where your eye catches a cluster.
+- **Hit Stepping & Outline:** Use `◀`/`▶` (`Shift+F3` / `F3`) to jump strictly from hit to hit, or press `Ctrl+Shift+O` to jump by chapter or Scrivener scene in the Outline / Binder sidebar.
 
 ## Menus At A Glance
 ### File
