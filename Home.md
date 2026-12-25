@@ -1,8 +1,14 @@
-<img src="https://raw.githubusercontent.com/FoolishFrost/Editorial/main/assets/editorial_icon.png" alt="Editorial" width="72" />
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FoolishFrost/Editorial/main/assets/editorial_logo_dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FoolishFrost/Editorial/main/assets/editorial_logo_light.png" />
+    <img alt="Editorial" src="https://raw.githubusercontent.com/FoolishFrost/Editorial/main/assets/editorial_logo_light.png" width="240" />
+  </picture>
+</p>
 
 # Editorial User Manual
 
-Editorial is a fiction-focused desktop editor for drafting, revision, and fast style-analysis passes.
+**Editorial** lets you take your draft by the horns and cut the bull out of revision. With distraction-free **Simple View** and native support for **Scrivener, Word, and RTF**, you can focus not just on rewriting, but on spotting flaws and habits in your own manuscript you might never have noticed before. Cut a clear path through the labyrinth between rough draft and finished book.
 
 <img src="https://raw.githubusercontent.com/FoolishFrost/Editorial/main/help/img/welcome_dialog.jpg" alt="Editorial Welcome &amp; Safety Overview" width="600" />
 
