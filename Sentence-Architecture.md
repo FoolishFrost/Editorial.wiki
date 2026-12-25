@@ -23,6 +23,7 @@ Even when your vocabulary and sentence lengths vary, starting five sentences in 
 
 * **Interactive Status Bar Legend:** Click any archetype badge on the bottom status bar to filter the text, left-gutter heatmap, and `F3` stepping to just the sentence shapes you care about. Your chosen key filters stay active when refreshing (`F5`) and reset cleanly when you switch to another mode.
 * **Ignore Dialogue (On by default):** Keeps spoken dialogue out of structural narration counts.
+* **Live Paragraph Analysis (Auto):** When enabled under **Tools → Live Paragraph Analysis (Auto)**, Sentence Architecture re-analyzes your edited paragraph neighborhood automatically and patches both the legend counts and left-gutter heatmap locally without a full-document rescan.
 * **Read the Left Gutter:** Healthy prose looks like a varied barcode of colors; long solid blocks of one color show where to vary your sentence openings.
 
 ---
