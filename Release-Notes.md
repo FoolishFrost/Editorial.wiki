@@ -2,6 +2,10 @@
 
 Historical release notes for Editorial desktop builds.
 
+## Notes For 2.2.2
+* **Instant Sentence Highlight Tracking During Read Aloud:** Fixed the spoken-sentence underline trailing behind the voice on long manuscripts by replacing full-document `displaylines` scans with O(1) viewport-local pixel centering and per-session line/pill map caching (~200× faster on full novels).
+* **Low-Latency Voice-to-Highlight Sync:** Tuned the Read-Aloud worker's PortAudio stream to low latency (`~120 ms`) and synchronized highlight switches with the audio output buffer (with automatic cancellation on Pause/Stop). Existing Read-Aloud users can click **Reinstall / Update Add-On** in **Help → Check for Updates → Optional Add-Ons** to grab the refreshed `read-aloud-v1` pack.
+
 ## Notes For 2.2.1
 * **Gapless, Sample-Accurate Read-Aloud Pacing:** Read Aloud now uses a single continuously open PortAudio output stream inside the optional voice worker instead of reopening the Windows audio device between sentences. Setting **Pause Between Sentences** to `0 ms` eliminates dead-air warmup gaps, and longer pause values hold exact millisecond timing and update live while reading.
 * **12-Sentence Background Lookahead & Faster CPU Synthesis:** Pre-buffers 2 sentences before speaking and synthesizes up to 12 sentences ahead on a background CPU thread (with ONNX Runtime tuned to `intra_op_num_threads=0` + `ORT_ENABLE_ALL`), eliminating stalls when a short sentence precedes a long complex sentence.
