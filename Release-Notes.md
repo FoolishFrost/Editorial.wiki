@@ -2,6 +2,11 @@
 
 Historical release notes for Editorial desktop builds.
 
+## Notes For 2.1.8
+* **Live Paragraph Analysis & Local Heatmap Patching for Sentence Architecture:** Enabling **Tools → Live Paragraph Analysis (Auto)** now updates Sentence Architecture automatically on your edited paragraph neighborhood off the UI thread—patching text highlights, bottom legend counts, and the left-gutter heatmap locally without scanning the entire book or resetting your bottom legend filters.
+* **Pill-Aware Highlight Alignment Across All 15 Modes (#88):** Fixed a 1-character leftward highlight drift on lines containing embedded RTF/DOCX token pills (`[FN]`, `[Image]`, `[Table]`, `[Object]`) across every analysis mode and N-gram Scan.
+* **Same-Hash Edge-Edit Live Rescan Fix (#88):** Deleting and retyping the same edge character (such as a sentence's opening letter or closing period) now triggers live rescanning across all 11 live modes so Tk tag edges snap back cleanly and clear pending Refresh state automatically.
+
 ## Notes For 2.1.7
 * **Unified `Simultaneous` Archetype (No Extra Checkbox):** Mid-sentence *as/while* action clauses and trailing `, -ing` participial tails are now classified straight into Sentence Architecture's **Simultaneous** archetype alongside front-loaded *As/When/While* setups—removing the extra toolbar checkbox, enabling 3+ consecutive stacking automatically, and letting one bottom legend pill control all of them together.
 * **Persistent Bottom Key Filters Within Sentence Architecture:** Turning off archetype pills on the bottom status bar now stays preserved across `F5` refreshes, **Ignore Dialogue** toggles, and theme changes, resetting cleanly only when you leave Sentence Architecture for another mode.
