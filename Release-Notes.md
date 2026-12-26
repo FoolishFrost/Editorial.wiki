@@ -2,6 +2,10 @@
 
 Historical release notes for Editorial desktop builds.
 
+## Notes For 2.3.1
+* **Pixel-Accurate Note Mode Heatmap:** Fixed Note Mode left-gutter markers drifting off from their true position on manuscripts with mixed short dialogue lines and long wrapped paragraphs by switching to Tk's exact `ypixels` vertical coordinates, recomputed live on redraw, with crisp 3 px coral (Read-Aloud Flag) and gold (Note) markers.
+* **Upgraded About Dialog, Licenses, & Support Email:** Added built-in **License & Terms…** and **Third-Party Licenses…** viewers and trademark notices to **Help → About Editorial**, bundled `LICENSE` and `THIRD_PARTY_LICENSES.txt` across all packages, and updated support contact to `FoolishFrost@gmail.com`.
+
 ## Notes For 2.3.0
 * **New Note Mode (`Tools → Note Mode`, `Ctrl+Shift+N`) & Bottom Inline Note Drawer:** View, navigate (`F3`/`Shift+F3`), add, and edit manuscript notes in both **Simple View** and **Formatted View** using a collapsible bottom-edge Note Drawer (click a note to open & edit live; click unnoted prose to hide) and a 2-color stacked left-gutter heatmap.
 * **Hands-Free `Ctrl`-Tap Flagging During Read Aloud:** Pressing Play in **Tools → Read Aloud** automatically switches into **Note Mode**; tapping either `Ctrl` key by itself flags the currently spoken sentence in coral without interrupting playback (while normal shortcuts like `Ctrl+S`/`Ctrl+C` never misfire). Editing a `[Read Aloud]` flag into real note text automatically shifts its highlight from Coral (Flag) to Warm Gold (Note).
