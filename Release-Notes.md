@@ -2,6 +2,11 @@
 
 Historical release notes for Editorial desktop builds.
 
+## Notes For 2.2.1
+* **Gapless, Sample-Accurate Read-Aloud Pacing:** Read Aloud now uses a single continuously open PortAudio output stream inside the optional voice worker instead of reopening the Windows audio device between sentences. Setting **Pause Between Sentences** to `0 ms` eliminates dead-air warmup gaps, and longer pause values hold exact millisecond timing and update live while reading.
+* **12-Sentence Background Lookahead & Faster CPU Synthesis:** Pre-buffers 2 sentences before speaking and synthesizes up to 12 sentences ahead on a background CPU thread (with ONNX Runtime tuned to `intra_op_num_threads=0` + `ORT_ENABLE_ALL`), eliminating stalls when a short sentence precedes a long complex sentence.
+* **Tighter Silence Trimming & Wider Pause Slider (`0–1000 ms`):** Cut hidden leading/trailing breath tails down to `~12 ms` with click-free fades and expanded **Sound Settings (`⚙`)** Pause Between Sentences up to **`1.0s`** (`0–1000 ms`). Existing v2.2.0 add-on users can click **Reinstall / Update Add-On** in **Help → Check for Updates → Optional Add-Ons** to grab the refreshed `read-aloud-v1` pack.
+
 ## Notes For 2.2.0
 * **Optional Offline Read-Aloud (`Tools → Read Aloud`, `Ctrl+Shift+L`):** Natural local CPU text-to-speech powered by Kokoro-82M (zero cloud, zero AI rewriting, zero GPLv3) shipped as a separate optional ~100 MB voice pack so Editorial's base download stays lean (~67 MB).
 * **One-Click Add-On Management (`Help → Check for Updates`):** Download, reinstall, install from a local ZIP, or uninstall the Read-Aloud voice pack directly inside **Help → Check for Updates → Optional Add-Ons** (or follow the automatic prompt the first time you invoke **Tools → Read Aloud**).
