@@ -27,4 +27,4 @@ Every writer leans on favorite micro-gestures during a first draft. One *shrug* 
 * **Ignore Dialogue:** Enabled by default on the toolbar. Navigate with `F3` / `Shift+F3` and refresh with `F5`.
 
 ---
-← [15. Sticky Sentences](Sticky-Sentences) · [All Analysis Tools](Tools-Menu-Reference) · [[Home]]
+← [15. Sticky Sentences](Sticky-Sentences) · [All Analysis Tools](Tools-Menu-Reference) · [[Home]] · [17. Note Mode](Note-Mode) →

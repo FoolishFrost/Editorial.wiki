@@ -2,6 +2,11 @@
 
 Historical release notes for Editorial desktop builds.
 
+## Notes For 2.3.0
+* **New Note Mode (`Tools → Note Mode`, `Ctrl+Shift+N`) & Bottom Inline Note Drawer:** View, navigate (`F3`/`Shift+F3`), add, and edit manuscript notes in both **Simple View** and **Formatted View** using a collapsible bottom-edge Note Drawer (click a note to open & edit live; click unnoted prose to hide) and a 2-color stacked left-gutter heatmap.
+* **Hands-Free `Ctrl`-Tap Flagging During Read Aloud:** Pressing Play in **Tools → Read Aloud** automatically switches into **Note Mode**; tapping either `Ctrl` key by itself flags the currently spoken sentence in coral without interrupting playback (while normal shortcuts like `Ctrl+S`/`Ctrl+C` never misfire). Editing a `[Read Aloud]` flag into real note text automatically shifts its highlight from Coral (Flag) to Warm Gold (Note).
+* **Native In-File Note Persistence & RTF-Minimum Saves:** Notes and Read-Aloud flags save natively inside **Scrivener 3 (`.scriv`)** (coral Inspector Comments for unedited flags, yellow for regular/edited notes), **Word (`.docx`)**, and **RTF (`.rtf`)**. Plain `.txt`/`.md` files can still be opened/imported, while Save / Save As now saves as `.rtf` or `.docx` (RTF minimum).
+
 ## Notes For 2.2.2
 * **Instant Sentence Highlight Tracking During Read Aloud:** Fixed the spoken-sentence underline trailing behind the voice on long manuscripts by replacing full-document `displaylines` scans with O(1) viewport-local pixel centering and per-session line/pill map caching (~200× faster on full novels).
 * **Low-Latency Voice-to-Highlight Sync:** Tuned the Read-Aloud worker's PortAudio stream to low latency (`~120 ms`) and synchronized highlight switches with the audio output buffer (with automatic cancellation on Pause/Stop). Existing Read-Aloud users can click **Reinstall / Update Add-On** in **Help → Check for Updates → Optional Add-Ons** to grab the refreshed `read-aloud-v1` pack.

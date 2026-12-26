@@ -33,3 +33,4 @@
 - [14. Consistency Checker](Consistency-Checker)
 - [15. Sticky Sentences](Sticky-Sentences)
 - [16. Crutch Words](Crutch-Words)
+- [17. Note Mode](Note-Mode)
