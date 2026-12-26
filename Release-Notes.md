@@ -2,6 +2,11 @@
 
 Historical release notes for Editorial desktop builds.
 
+## Notes For 2.1.9
+* **3-Tier Severity in Proximity Echo Radar (Blue / Amber / Red):** Proximity Echo Radar now highlights standard 2-occurrence echoes in **Blue**, tight spacing or 3x local clusters in **Amber**, and immediate back-to-back repeats or 4+ local clusters in **Red**.
+* **3+ Consecutive Same Sentence-Start Echoes (Red):** Echo Radar now flags runs of **three or more consecutive sentences starting with the same word**—including short words and pronouns like *He*, *She*, *The*, and *I*—in **Red** across adjacent paragraphs (resetting cleanly at scene breaks, Scrivener dividers, and 2+ blank lines, ignoring abbreviations like `Dr.`/`Mr.`, and respecting **Ignore Dialogue**).
+* **High-Contrast Yellow Cursor Focus & 3-Color Stacked Heatmap:** Placing your cursor on any highlighted echo or red sentence starter lights up all nearby siblings (or every sentence start in that run) in high-contrast **yellow + underline** while the left-gutter heatmap renders stacked **Red / Amber / Blue** bars so severe repetition hotspots jump out immediately.
+
 ## Notes For 2.1.8
 * **Live Paragraph Analysis & Local Heatmap Patching for Sentence Architecture:** Enabling **Tools → Live Paragraph Analysis (Auto)** now updates Sentence Architecture automatically on your edited paragraph neighborhood off the UI thread—patching text highlights, bottom legend counts, and the left-gutter heatmap locally without scanning the entire book or resetting your bottom legend filters.
 * **Pill-Aware Highlight Alignment Across All 15 Modes (#88):** Fixed a 1-character leftward highlight drift on lines containing embedded RTF/DOCX token pills (`[FN]`, `[Image]`, `[Table]`, `[Object]`) across every analysis mode and N-gram Scan.
