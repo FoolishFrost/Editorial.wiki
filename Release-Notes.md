@@ -2,6 +2,13 @@
 
 Historical release notes for Editorial desktop builds.
 
+## Notes For 2.2.0
+* **Optional Offline Read-Aloud (`Tools → Read Aloud`, `Ctrl+Shift+L`):** Natural local CPU text-to-speech powered by Kokoro-82M (zero cloud, zero AI rewriting, zero GPLv3) shipped as a separate optional ~100 MB voice pack so Editorial's base download stays lean (~67 MB).
+* **One-Click Add-On Management (`Help → Check for Updates`):** Download, reinstall, install from a local ZIP, or uninstall the Read-Aloud voice pack directly inside **Help → Check for Updates → Optional Add-Ons** (or follow the automatic prompt the first time you invoke **Tools → Read Aloud**).
+* **Floating Speech Palette & Live Revision Flow:** Opens as a compact free-floating control window (`▶ Play/Pause`, `■ Stop`, `⏮`/`⏭`, and `⚙` Sound Settings). Active sentences highlight and stay centered vertically as Editorial reads; closing the floating window never interrupts playback, and clicking or typing in the prose pauses reading immediately so you can fix a line and resume from your cursor.
+* **Sound Settings (`⚙`) & Custom Pronunciations:** Switch Male/Female US & UK voices, adjust speed (`0.75×–1.75×`), shorten inter-sentence pauses (`0–600 ms`), and teach custom character or place names via **Pronunciations…** (with live **Test Word**).
+* **7-Page Welcome & Tips Onboarding & Updated Manuals:** Added Page 7 introducing Offline Read-Aloud to **Help → Welcome & Tips…** and updated the offline manual and Wiki.
+
 ## Notes For 2.1.9
 * **3-Tier Severity in Proximity Echo Radar (Blue / Amber / Red):** Proximity Echo Radar now highlights standard 2-occurrence echoes in **Blue**, tight spacing or 3x local clusters in **Amber**, and immediate back-to-back repeats or 4+ local clusters in **Red**.
 * **3+ Consecutive Same Sentence-Start Echoes (Red):** Echo Radar now flags runs of **three or more consecutive sentences starting with the same word**—including short words and pronouns like *He*, *She*, *The*, and *I*—in **Red** across adjacent paragraphs (resetting cleanly at scene breaks, Scrivener dividers, and 2+ blank lines, ignoring abbreviations like `Dr.`/`Mr.`, and respecting **Ignore Dialogue**).

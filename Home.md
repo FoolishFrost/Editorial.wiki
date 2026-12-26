@@ -13,10 +13,10 @@
 <img src="https://raw.githubusercontent.com/FoolishFrost/Editorial/main/help/img/welcome_dialog.jpg" alt="Editorial Welcome &amp; Safety Overview" width="600" />
 
 ## Current Release
-- Latest release page: https://github.com/FoolishFrost/Editorial/releases/tag/v2.1.9
-- Installer download: https://github.com/FoolishFrost/Editorial/releases/download/v2.1.9/Editorial-Setup-2.1.9.exe
-- Portable download: https://github.com/FoolishFrost/Editorial/releases/download/v2.1.9/Editorial-2.1.9-portable.zip
-- SHA-256 checksums: https://github.com/FoolishFrost/Editorial/releases/download/v2.1.9/SHA256SUMS.txt
+- Latest release page: https://github.com/FoolishFrost/Editorial/releases/tag/v2.2.0
+- Installer download: https://github.com/FoolishFrost/Editorial/releases/download/v2.2.0/Editorial-Setup-2.2.0.exe
+- Portable download: https://github.com/FoolishFrost/Editorial/releases/download/v2.2.0/Editorial-2.2.0-portable.zip
+- SHA-256 checksums: https://github.com/FoolishFrost/Editorial/releases/download/v2.2.0/SHA256SUMS.txt
 - Release notes: [[Release Notes]]
 - Source repository: https://github.com/FoolishFrost/Editorial
 
@@ -157,6 +157,7 @@ Editorial is built for full-length novels of 100,000+ words and gives you two fa
 - Refresh (`F5`)
 - Live Paragraph Analysis (Auto)
 - Character / POV Names…
+- Read Aloud (`Ctrl+Shift+L`)
 - Word Count…
 - Diagnostic Summary Report…
 
@@ -164,8 +165,8 @@ Editorial is built for full-length novels of 100,000+ words and gives you two fa
 - Welcome & Tips…
 - Docs (`F1`)
 - Menu Reference
-- Check for Updates
+- Check for Updates *(also manages the optional Offline Read-Aloud Voice Pack)*
 - About Editorial
 
 ## Version
-Current manual version: **2.1.9**.
+Current manual version: **2.2.0**.
